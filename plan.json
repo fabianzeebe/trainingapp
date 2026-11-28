@@ -1,7 +1,7 @@
 {
  "planId": "hamburg-2027",
- "version": 5,
- "generated": "2026-11-24",
+ "version": 6,
+ "generated": "2026-11-28",
  "goal": {
   "name": "Haspa Marathon Hamburg",
   "date": "2027-04-25",
@@ -1790,6 +1790,26 @@
    ]
   },
   {
+   "id": "2026-12-11-2",
+   "date": "2026-12-11",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2026-12-12-1",
    "date": "2026-12-12",
    "sport": "bike",
@@ -2070,6 +2090,26 @@
       }
      ]
     }
+   ]
+  },
+  {
+   "id": "2026-12-18-2",
+   "date": "2026-12-18",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -2388,6 +2428,26 @@
    ]
   },
   {
+   "id": "2026-12-25-2",
+   "date": "2026-12-25",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2026-12-26-1",
    "date": "2026-12-26",
    "sport": "bike",
@@ -2600,6 +2660,26 @@
      "km": 12,
      "label": "Locker"
     }
+   ]
+  },
+  {
+   "id": "2027-01-01-2",
+   "date": "2027-01-01",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -2825,6 +2905,26 @@
       }
      ]
     }
+   ]
+  },
+  {
+   "id": "2027-01-08-2",
+   "date": "2027-01-08",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -3085,6 +3185,26 @@
      "km": 10,
      "label": "Locker"
     }
+   ]
+  },
+  {
+   "id": "2027-01-15-2",
+   "date": "2027-01-15",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -3436,6 +3556,26 @@
    ]
   },
   {
+   "id": "2027-01-22-2",
+   "date": "2027-01-22",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-01-23-1",
    "date": "2027-01-23",
    "sport": "run",
@@ -3627,6 +3767,26 @@
      "km": 9,
      "label": "Locker"
     }
+   ]
+  },
+  {
+   "id": "2027-01-29-2",
+   "date": "2027-01-29",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -3891,6 +4051,26 @@
       }
      ]
     }
+   ]
+  },
+  {
+   "id": "2027-02-05-2",
+   "date": "2027-02-05",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -4185,6 +4365,26 @@
    ]
   },
   {
+   "id": "2027-02-12-2",
+   "date": "2027-02-12",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-02-13-1",
    "date": "2027-02-13",
    "sport": "run",
@@ -4427,6 +4627,26 @@
    ]
   },
   {
+   "id": "2027-02-19-2",
+   "date": "2027-02-19",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-02-20-1",
    "date": "2027-02-20",
    "sport": "run",
@@ -4659,6 +4879,26 @@
      "km": 10,
      "label": "Locker"
     }
+   ]
+  },
+  {
+   "id": "2027-02-26-2",
+   "date": "2027-02-26",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -4915,6 +5155,26 @@
    ]
   },
   {
+   "id": "2027-03-05-2",
+   "date": "2027-03-05",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-03-06-1",
    "date": "2027-03-06",
    "sport": "run",
@@ -5142,6 +5402,26 @@
      "km": 7,
      "label": "Locker"
     }
+   ]
+  },
+  {
+   "id": "2027-03-12-2",
+   "date": "2027-03-12",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -5455,6 +5735,26 @@
    ]
   },
   {
+   "id": "2027-03-19-2",
+   "date": "2027-03-19",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-03-20-1",
    "date": "2027-03-20",
    "sport": "run",
@@ -5743,6 +6043,26 @@
       }
      ]
     }
+   ]
+  },
+  {
+   "id": "2027-03-26-2",
+   "date": "2027-03-26",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {
@@ -6037,6 +6357,26 @@
    ]
   },
   {
+   "id": "2027-04-02-2",
+   "date": "2027-04-02",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-04-03-1",
    "date": "2027-04-03",
    "sport": "run",
@@ -6250,6 +6590,26 @@
    ]
   },
   {
+   "id": "2027-04-09-2",
+   "date": "2027-04-09",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
+   ]
+  },
+  {
    "id": "2027-04-10-1",
    "date": "2027-04-10",
    "sport": "run",
@@ -6459,6 +6819,26 @@
       }
      ]
     }
+   ]
+  },
+  {
+   "id": "2027-04-16-2",
+   "date": "2027-04-16",
+   "sport": "gym",
+   "title": "Prävention – Hüfte, Schienbein, Waden",
+   "load": "easy",
+   "min": 25,
+   "desc": "Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.",
+   "exercises": [
+    "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
+    "Seitstütz mit Beinabduktion – 2× 10/Seite",
+    "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
+    "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
+    "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
+    "Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite",
+    "Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite",
+    "Short Foot & Zehen spreizen – 2× 30s"
    ]
   },
   {

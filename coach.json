@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:17:34.957Z",
+ "updated": "2026-11-28T14:58:08.261Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1469,6 +1469,15 @@
      }
     ]
    }
+  },
+  "2026-12-18-2": {
+   "modNote": "Coach: Fr 18.12. ist der vorgezogene lange Lauf – Prävention am Samstag nach dem lockeren Lauf (geht auch ohne Gym: Band + Körpergewicht).",
+   "date": "2026-12-19"
+  },
+  "2027-03-12-2": {
+   "modNote": "Coach: Zwei Tage vor dem HM-Formtest: keine Zusatzbelastung.",
+   "cancelled": true,
+   "cancelReason": "Coach: Zwei Tage vor dem HM-Formtest: keine Zusatzbelastung."
   }
  }
 }

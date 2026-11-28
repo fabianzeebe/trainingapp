@@ -427,6 +427,20 @@ const GYM_PROGRAMS = {
       'Abschluss: Wadenheben auf Stufe 3× 15',
     ],
   },
+  P: {
+    title: 'Prävention – Hüfte, Schienbein, Waden',
+    exercises: [
+      'Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk',
+      'Seitstütz mit Beinabduktion – 2× 10/Seite',
+      'Monster Walk mit Miniband – 2× 15 Schritte/Richtung',
+      'Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite',
+      'Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite',
+      'Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20',
+      'Wadenheben einbeinig, Knie gestreckt – 2× 15/Seite',
+      'Wadenheben einbeinig, Knie gebeugt (Soleus) – 2× 15/Seite',
+      'Short Foot & Zehen spreizen – 2× 30s',
+    ],
+  },
   L: {
     title: 'Stabi Light – Aktivierung',
     exercises: [
@@ -448,7 +462,7 @@ export function gym(key = 'A', min = 50) {
     title: p.title,
     load: 'easy',
     min,
-    desc: key === 'L' ? 'Kurze Aktivierung im Gym.' : 'Stabi- und Kraftprogramm: saubere Technik, 1–2 Wiederholungen „im Tank“ lassen. Pausen 45–60s.',
+    desc: key === 'L' ? 'Kurze Aktivierung im Gym.' : key === 'P' ? 'Kurze Präventionseinheit nach dem lockeren Lauf: leicht, sauber, kein Muskelkater. Schmerzt eine Übung (z. B. Hüftbeuger), weglassen.' : 'Stabi- und Kraftprogramm: saubere Technik, 1–2 Wiederholungen „im Tank“ lassen. Pausen 45–60s.',
     exercises: p.exercises,
   };
 }

@@ -12,7 +12,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const A = { ...DEFAULT_ATHLETE, mpPace: 241 };
 
 const PLAN_ID = 'hamburg-2027';
-const VERSION = 5;
+const VERSION = 6;
 const START = '2026-11-02';
 
 const PHASES = {
@@ -291,6 +291,12 @@ const WEEKS = [
     [RUN.long({ km: 16 })],
   ] },
 ];
+
+// ---------- Zweite Kraft-Einheit (Prävention) ab KW 50 ----------
+// Freitags nach dem lockeren Lauf, 25 min; nicht in Rennwoche und Erholung (Absprache 28.11.2026)
+WEEKS.forEach((wk, wi) => {
+  if (wi >= 5 && !['race', 'recovery'].includes(wk.phase)) wk.d[4].push(gym('P', 25));
+});
 
 // ---------- Füll-Läufe bemessen ----------
 function sizeFills(week) {
