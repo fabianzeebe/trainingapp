@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:32:43.766Z",
+ "updated": "2026-11-29T15:19:28.879Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1504,6 +1504,23 @@
    "modNote": "Coach: Zwei Tage vor dem HM-Formtest: keine Zusatzbelastung.",
    "cancelled": true,
    "cancelReason": "Coach: Zwei Tage vor dem HM-Formtest: keine Zusatzbelastung."
+  },
+  "2026-12-01-1": {
+   "modNote": "Coach: Hüftbeuger rechts noch spürbar: maximale Bergsprints in der Entlastungswoche durch lockeren Lauf ersetzt.",
+   "replaced": {
+    "sport": "run",
+    "title": "Lauf locker (statt Bergsprints)",
+    "load": "easy",
+    "desc": "Bergsprints belasten den Hüftbeuger maximal – solange er sich meldet, lieber nur locker: 10 km, HF unter 140, flach. Davor 5 min Hüft-Mobility.",
+    "steps": [
+     {
+      "t": "easy",
+      "zone": "E",
+      "km": 10,
+      "label": "Locker"
+     }
+    ]
+   }
   }
  }
 }

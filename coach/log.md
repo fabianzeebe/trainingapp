@@ -65,3 +65,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-11-28 13:17 UTC – 28.11. Lauf locker importiert: 11,2 km, 4:58/km, HF 138, ohne Steigerungen (Hüftbeuger noch spürbar). So-Longrun auf 22 km flach angepasst.
 - 2026-11-28 14:58 UTC – Prävention (2. Kraft-Einheit, freitags ab KW 50) eingeplant, Plan v6. 18.12. → 19.12. verschoben, 12.03. (vor HM-Test) gestrichen.
 - 2026-11-29 14:32 UTC – 29.11. Langer Lauf importiert: 26,3 km (Soll 22 km flach), 4:49/km, HF 144, km 24 in 4:18. Deutlich über Plan trotz Hüftbeuger-Hinweis.
+- 2026-11-29 15:19 UTC – Anpassung 2026-12-01-1: Bergsprints → Lauf locker 10 km (Hüftbeuger, Entlastungswoche). Athlet will KW 49 bewusst ruhig halten.
