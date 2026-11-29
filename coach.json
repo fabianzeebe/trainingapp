@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:58:08.261Z",
+ "updated": "2026-11-29T14:32:43.766Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -726,6 +726,31 @@
     "0,2 km · HF 139"
    ],
    "coach": "Locker und gleichmäßig (Ø 4:58/km, HF 138) – richtig, die Steigerungen wegzulassen, solange der Hüftbeuger sich meldet. Für den langen Lauf morgen: flach statt wellig und 22 statt 24 km, damit die Hüfte nicht bergauf zusätzlich gefordert wird."
+  },
+  "2026-11-29-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-11-29",
+   "min": 126,
+   "km": 26.3,
+   "pace": 289,
+   "hr": 144,
+   "maxHr": 158,
+   "watts": null,
+   "np": null,
+   "elev": 126,
+   "stravaId": "21163508576",
+   "note": "Gut gefühlt, hinten raus etwas schneller geworden (nicht geplant).",
+   "laps": [
+    "km 1–5 · 5:08 → 4:59/km · HF 137–142",
+    "km 6–10 · 4:49–4:53 · HF 143–147",
+    "km 11–15 · 4:42–4:50 · HF 142–144",
+    "km 16–22 · 4:41–4:55 · HF 142–146",
+    "km 23 · 4:33 · HF 152",
+    "km 24 · 4:18 · HF 152",
+    "km 25–26 · 4:51–5:00 · HF 139–145"
+   ],
+   "coach": "Fitnessmäßig ein starker Lauf: 26,3 km in Ø 4:49/km bei HF 144, Halbmarathon-Durchgang in 1:44:46, und auch km 24 in 4:18 ohne Einbruch danach. Aber: geplant waren wegen des Hüftbeugers 22 km flach – geworden sind 26,3 km mit 126 hm und einem schnellen Schluss. Das ist die dritte Woche in Folge über dem Plan. Wenn die Hüfte jetzt ruhig ist, Glück gehabt; die Entlastungswoche kommt genau richtig."
   }
  },
  "extras": {
@@ -866,7 +891,8 @@
   "2026-10-26": "Erholungswoche nach dem Isartal-HM (vor Planstart): 2 Läufe mit 35 km (10,5 km locker + 24,5 km Long Run), 2 Gravel-Ausfahrten mit ~4:45 h und 1× Beine & Stabi. Alle Läufe im Grundlagenbereich (HF Ø 138–141) ohne nennenswerte HF-Drift – die Erholung vom HM ist gut verlaufen und die aerobe Basis stimmt. Einziger Punkt: der Long Run 5 Tage nach dem HM war früh, durch den Ruhetag am Samstag aber gut abgefangen. Ausblick KW 45: Mo Ruhetag, Di/Mi locker laufen + Stabi, ab Do Gardasee mit Fokus Rad. Ab Montag ordne ich alles dem Plan zu.",
   "2026-11-02": "KW 45 (Übergang): Laufen 20,3 km in 2 Einheiten (Soll ~30 km, geplant reduziert wegen Gardasee), beide sehr kontrolliert bei Ø 5:00/km und HF 137–138 ohne Drift. Stabi 1× erledigt. Rad 4 Tage, rund 12 h und ~5.600 hm – Umfang wie geplant, Intensität deutlich höher: Do 60' @ 79 %, Fr 3×20' @ 88 %, Sa 3:41 h Grundlage, So 5×5' progressiv bis 104 % FTP. Für eine Übergangswoche nach dem HM war das zu viel Qualität, die Daten zeigen aber keine Ermüdung (HF bergauf niedrig, Leistung am vierten Tag noch steigend). Auffällig stark auf dem Rad: 283 W über 20' bei HF 148 und 333 W über 5' – Vorschlag: FTP-Check (z. B. 20'-Test) in einer der nächsten Wochen, möglicherweise liegt die FTP bei ~330–335 W. Ausblick KW 46 (Base, 48 km Lauf): Montag komplett frei, Dienstag Fahrtspiel 8×1'/1' nach Gefühl, Rad unter der Woche ruhig halten. Ab jetzt hat der Lauf wieder Vorrang.",
   "2026-11-09": "KW 46 (Base 1): Laufen 50,3 km in 5 Läufen (Soll 48; Sa-Lauf ausgelassen, dafür Mo zusätzlich 8 km). Qualität: Fahrtspiel 8×1' souverän (meist 3:27–3:30/km, HF unter Schwelle), langer Lauf 20,8 km ohne HF-Drift und mit schnellerem Schluss – sehr gute aerobe Signale. Die lockeren Läufe liegen jetzt wieder bei ~5:00–5:05/km mit HF 136–138, die Gardasee-Müdigkeit ist raus. Rad 4:18 h (Soll ~5 h nach Absage Di): Grundlage-Pyramide 210 W, Sweet Spot 2×12' punktgenau mit 287 W trotz schlechter Nacht, 2:27 h Grundlage bei 4 °C. Stabi B mit Gewichten erledigt. Belastung insgesamt gut verteilt, keine Ermüdungszeichen. Ausblick KW 47 (53 km): Bergläufe 8×60s am Dienstag, Kraftausdauer am Rad am Donnerstag, langer Lauf 22 km am Sonntag. Hinweis: Läufe bitte nicht zu oft verlängern – die Steigerung kommt über den Plan.",
-  "2026-11-16": "KW 47 (Base 2): Laufen 61 km in 5 Läufen (Plan 53, nach Anpassung 49) – Mehrumfang durch Montagslauf und längeres Ein-/Auslaufen bei den Bergläufen. Qualität: Bergläufe 8×60s stark und progressiv (255→289 m), Steigerungen sauber 3:41→3:14/km, langer Lauf 22,1 km ohne HF-Drift. Lockere Läufe jetzt 4:55–5:00/km bei HF 132–139 – deutlich ökonomischer als Anfang November (5:00 bei HF 137–138). Rad 5:45 h (Soll 5,9 h): Grundlage-Pyramide mit weniger Drift als in KW 46, Kraftausdauer wegen Muskelkater mit höherer Kadenz (274–280 W), Gravel-Tempo 276/284 W – wieder über der Vorgabe bei stabiler HF → FTP-Test am Mi 02.12. eingeplant. Stabi C mit Gewichten (Hip Thrust 50 kg), danach leichter Muskelkater. Fazit: sehr gute Woche, keine Ermüdungszeichen, aber zweimal in Folge über dem Laufplan. Ausblick KW 48 (58 km): Mo echter Ruhetag, Di erster Progressionslauf, Do Sweet Spot 2×20', So 24 km wellig. Laufumfang diesmal möglichst nah an 58 km halten."
+  "2026-11-16": "KW 47 (Base 2): Laufen 61 km in 5 Läufen (Plan 53, nach Anpassung 49) – Mehrumfang durch Montagslauf und längeres Ein-/Auslaufen bei den Bergläufen. Qualität: Bergläufe 8×60s stark und progressiv (255→289 m), Steigerungen sauber 3:41→3:14/km, langer Lauf 22,1 km ohne HF-Drift. Lockere Läufe jetzt 4:55–5:00/km bei HF 132–139 – deutlich ökonomischer als Anfang November (5:00 bei HF 137–138). Rad 5:45 h (Soll 5,9 h): Grundlage-Pyramide mit weniger Drift als in KW 46, Kraftausdauer wegen Muskelkater mit höherer Kadenz (274–280 W), Gravel-Tempo 276/284 W – wieder über der Vorgabe bei stabiler HF → FTP-Test am Mi 02.12. eingeplant. Stabi C mit Gewichten (Hip Thrust 50 kg), danach leichter Muskelkater. Fazit: sehr gute Woche, keine Ermüdungszeichen, aber zweimal in Folge über dem Laufplan. Ausblick KW 48 (58 km): Mo echter Ruhetag, Di erster Progressionslauf, Do Sweet Spot 2×20', So 24 km wellig. Laufumfang diesmal möglichst nah an 58 km halten.",
+  "2026-11-23": "KW 48 (Base 3): Laufen 61,3 km in 4 Läufen (Plan 58). Qualität: erster Progressionslauf punktgenau (Steady 4:31→4:24, MP 4:02/4:02/4:00 bei HF 159–162), langer Lauf 26,3 km in 4:49/km bei HF 144 – sehr gute aerobe Form. Lockere Läufe 4:58/km bei HF 137–138. Rad 4:47 h (Plan 6,3 h; Fr wegen Kälte auf 91′ Rolle gekürzt): Grundlage-Stufen sauber, Sweet Spot 2×20′ mit 290/289 W (HF 149/154). Stabi D erledigt. Auffällig: Hüftbeuger rechts seit Mittwoch spürbar, zieht in den vorderen Oberschenkel (Rectus femoris) – Steigerungen am Samstag ausgelassen, langer Lauf aber deutlich länger und welliger als die vereinbarten 22 km flach. Drei Wochen in Folge über dem Laufplan (61 / 61 / 61 km). Ausblick KW 49 (Entlastung, ~46 km): Bergsprints Di nur bei beschwerdefreier Hüfte, FTP-Test Mi 02.12., langer Lauf Fr 04.12. 18 km, Sa/So locker unterwegs. Bitte diese Woche wirklich entlasten – das ist die Woche, in der die Form der letzten drei Wochen ankommt."
  },
  "adjustments": {
   "2026-11-03-1": {
