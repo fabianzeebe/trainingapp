@@ -1,7 +1,7 @@
 {
  "planId": "hamburg-2027",
- "version": 6,
- "generated": "2026-11-28",
+ "version": 7,
+ "generated": "2026-12-01",
  "goal": {
   "name": "Haspa Marathon Hamburg",
   "date": "2027-04-25",
@@ -335,6 +335,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
@@ -586,6 +587,7 @@
     "Einbeiniges Kreuzheben (RDL) – 3× 8/Seite",
     "Step-ups auf Box (Knie über Hüfte) – 3× 10/Seite",
     "Exzentrisches Wadenheben (langsam ab) – 3× 12/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 3× 20s/Seite",
     "Hip Airplane – 3× 5/Seite",
     "Fußgymnastik: Handtuch greifen, Short Foot – 3× 30s"
@@ -841,6 +843,7 @@
     "Goblet Squat – 3× 10",
     "Hip Thrust (Langhantel) – 3× 10",
     "Seitliche Ausfallschritte – 3× 8/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Pogo Jumps (Fußgelenk-Sprünge) – 3× 20",
     "Sprung-Ausfallschritte (Split Jumps) – 3× 6/Seite",
     "Nordic Hamstring Curl (assistiert) – 3× 5",
@@ -1119,6 +1122,7 @@
     "· Seitstütz rechts / links",
     "· Superman / Rückenstrecker",
     "· Clamshells mit Band",
+    "· Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 4× 10s halten",
     "Abschluss: Wadenheben auf Stufe 3× 15"
    ]
   },
@@ -1366,6 +1370,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
@@ -1637,6 +1642,7 @@
     "Einbeiniges Kreuzheben (RDL) – 3× 8/Seite",
     "Step-ups auf Box (Knie über Hüfte) – 3× 10/Seite",
     "Exzentrisches Wadenheben (langsam ab) – 3× 12/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 3× 20s/Seite",
     "Hip Airplane – 3× 5/Seite",
     "Fußgymnastik: Handtuch greifen, Short Foot – 3× 30s"
@@ -1801,6 +1807,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -1950,6 +1957,7 @@
     "Goblet Squat – 3× 10",
     "Hip Thrust (Langhantel) – 3× 10",
     "Seitliche Ausfallschritte – 3× 8/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Pogo Jumps (Fußgelenk-Sprünge) – 3× 20",
     "Sprung-Ausfallschritte (Split Jumps) – 3× 6/Seite",
     "Nordic Hamstring Curl (assistiert) – 3× 5",
@@ -2104,6 +2112,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -2285,6 +2294,7 @@
     "· Seitstütz rechts / links",
     "· Superman / Rückenstrecker",
     "· Clamshells mit Band",
+    "· Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 4× 10s halten",
     "Abschluss: Wadenheben auf Stufe 3× 15"
    ]
   },
@@ -2439,6 +2449,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -2554,6 +2565,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
@@ -2674,6 +2686,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -2770,6 +2783,7 @@
     "Einbeiniges Kreuzheben (RDL) – 3× 8/Seite",
     "Step-ups auf Box (Knie über Hüfte) – 3× 10/Seite",
     "Exzentrisches Wadenheben (langsam ab) – 3× 12/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 3× 20s/Seite",
     "Hip Airplane – 3× 5/Seite",
     "Fußgymnastik: Handtuch greifen, Short Foot – 3× 30s"
@@ -2919,6 +2933,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -3031,6 +3046,7 @@
     "Goblet Squat – 3× 10",
     "Hip Thrust (Langhantel) – 3× 10",
     "Seitliche Ausfallschritte – 3× 8/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Pogo Jumps (Fußgelenk-Sprünge) – 3× 20",
     "Sprung-Ausfallschritte (Split Jumps) – 3× 6/Seite",
     "Nordic Hamstring Curl (assistiert) – 3× 5",
@@ -3199,6 +3215,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -3394,6 +3411,7 @@
     "· Seitstütz rechts / links",
     "· Superman / Rückenstrecker",
     "· Clamshells mit Band",
+    "· Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 4× 10s halten",
     "Abschluss: Wadenheben auf Stufe 3× 15"
    ]
   },
@@ -3567,6 +3585,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -3682,6 +3701,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
@@ -3781,6 +3801,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -3894,6 +3915,7 @@
     "Einbeiniges Kreuzheben (RDL) – 3× 8/Seite",
     "Step-ups auf Box (Knie über Hüfte) – 3× 10/Seite",
     "Exzentrisches Wadenheben (langsam ab) – 3× 12/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 3× 20s/Seite",
     "Hip Airplane – 3× 5/Seite",
     "Fußgymnastik: Handtuch greifen, Short Foot – 3× 30s"
@@ -4065,6 +4087,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -4200,6 +4223,7 @@
     "Goblet Squat – 3× 10",
     "Hip Thrust (Langhantel) – 3× 10",
     "Seitliche Ausfallschritte – 3× 8/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Pogo Jumps (Fußgelenk-Sprünge) – 3× 20",
     "Sprung-Ausfallschritte (Split Jumps) – 3× 6/Seite",
     "Nordic Hamstring Curl (assistiert) – 3× 5",
@@ -4376,6 +4400,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -4494,6 +4519,7 @@
     "· Seitstütz rechts / links",
     "· Superman / Rückenstrecker",
     "· Clamshells mit Band",
+    "· Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 4× 10s halten",
     "Abschluss: Wadenheben auf Stufe 3× 15"
    ]
   },
@@ -4638,6 +4664,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -4794,6 +4821,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
@@ -4893,6 +4921,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -5006,6 +5035,7 @@
     "Einbeiniges Kreuzheben (RDL) – 3× 8/Seite",
     "Step-ups auf Box (Knie über Hüfte) – 3× 10/Seite",
     "Exzentrisches Wadenheben (langsam ab) – 3× 12/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 3× 20s/Seite",
     "Hip Airplane – 3× 5/Seite",
     "Fußgymnastik: Handtuch greifen, Short Foot – 3× 30s"
@@ -5166,6 +5196,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -5416,6 +5447,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -5500,6 +5532,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
@@ -5746,6 +5779,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -5870,6 +5904,7 @@
     "Goblet Squat – 3× 10",
     "Hip Thrust (Langhantel) – 3× 10",
     "Seitliche Ausfallschritte – 3× 8/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Pogo Jumps (Fußgelenk-Sprünge) – 3× 20",
     "Sprung-Ausfallschritte (Split Jumps) – 3× 6/Seite",
     "Nordic Hamstring Curl (assistiert) – 3× 5",
@@ -6057,6 +6092,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -6198,6 +6234,7 @@
     "· Seitstütz rechts / links",
     "· Superman / Rückenstrecker",
     "· Clamshells mit Band",
+    "· Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 4× 10s halten",
     "Abschluss: Wadenheben auf Stufe 3× 15"
    ]
   },
@@ -6368,6 +6405,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -6493,6 +6531,7 @@
     "Einbeiniges Kreuzheben (RDL) – 3× 8/Seite",
     "Step-ups auf Box (Knie über Hüfte) – 3× 10/Seite",
     "Exzentrisches Wadenheben (langsam ab) – 3× 12/Seite",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 3× 20s/Seite",
     "Hip Airplane – 3× 5/Seite",
     "Fußgymnastik: Handtuch greifen, Short Foot – 3× 30s"
@@ -6601,6 +6640,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -6833,6 +6873,7 @@
     "Aufwärmen: 3 min Mobility Hüfte & Sprunggelenk",
     "Seitstütz mit Beinabduktion – 2× 10/Seite",
     "Monster Walk mit Miniband – 2× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Copenhagen Plank (kurzer Hebel) – 2× 20s/Seite",
     "Hüftbeuger isometrisch (Rückenlage, Knie gegen Widerstand halten) – 3× 30s/Seite",
     "Tibialis Raises (Rücken an der Wand, Fußspitzen hoch) – 2× 20",
@@ -7240,6 +7281,7 @@
     "Pallof Press (Kabel/Band) – 3× 10/Seite",
     "Glute Bridge einbeinig – 3× 12/Seite",
     "Monster Walk mit Miniband – 3× 15 Schritte/Richtung",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien) – 5× 10s",
     "Bird Dog mit Halt – 3× 8/Seite",
     "Wadenheben einbeinig – 3× 15/Seite"
    ]
