@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:19:28.879Z",
+ "updated": "2026-12-01T11:49:17.749Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -751,6 +751,27 @@
     "km 25–26 · 4:51–5:00 · HF 139–145"
    ],
    "coach": "Fitnessmäßig ein starker Lauf: 26,3 km in Ø 4:49/km bei HF 144, Halbmarathon-Durchgang in 1:44:46, und auch km 24 in 4:18 ohne Einbruch danach. Aber: geplant waren wegen des Hüftbeugers 22 km flach – geworden sind 26,3 km mit 126 hm und einem schnellen Schluss. Das ist die dritte Woche in Folge über dem Plan. Wenn die Hüfte jetzt ruhig ist, Glück gehabt; die Entlastungswoche kommt genau richtig."
+  },
+  "2026-12-01-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-01",
+   "min": 55,
+   "km": 11.3,
+   "pace": 294,
+   "hr": 137,
+   "maxHr": 143,
+   "watts": null,
+   "np": null,
+   "elev": 21,
+   "stravaId": "21187282258",
+   "note": "Etwas länger als geplant, um die Runde zu vervollständigen – HF und Pace eingehalten.",
+   "laps": [
+    "km 1 · 5:02 · HF 126",
+    "km 2–8 · 4:50–4:53 · HF 136–139",
+    "km 9–11 · 4:55–4:57 · HF 138–139"
+   ],
+   "coach": "Genau so soll ein Entlastungslauf aussehen: Ø 4:54/km bei HF 137, Maximum 143 – kein einziger Kilometer über dem HF-Deckel von 145, flach und gleichmäßig. 1,3 km mehr zum Rundenschluss sind bei dieser Intensität kein Problem. Morgen FTP-Test: gut ausgeruht reingehen."
   }
  },
  "extras": {
