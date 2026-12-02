@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:49:17.749Z",
+ "updated": "2026-12-02T09:49:25.638Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -772,6 +772,28 @@
     "km 9–11 · 4:55–4:57 · HF 138–139"
    ],
    "coach": "Genau so soll ein Entlastungslauf aussehen: Ø 4:54/km bei HF 137, Maximum 143 – kein einziger Kilometer über dem HF-Deckel von 145, flach und gleichmäßig. 1,3 km mehr zum Rundenschluss sind bei dieser Intensität kein Problem. Morgen FTP-Test: gut ausgeruht reingehen."
+  },
+  "2026-12-02-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-02",
+   "min": 53,
+   "km": 28.3,
+   "hr": 143,
+   "maxHr": 171,
+   "watts": 231,
+   "np": null,
+   "elev": 0,
+   "stravaId": "21199207692",
+   "note": "Test im ERG mit 320 W begonnen, auf 340 W gesteigert, nach gut 13 min abgebrochen. Komplett im Sitzen gefahren (auf der Rolle nie Wiegetritt).",
+   "laps": [
+    "Einfahren 15' · 178 → 210 → 225 W · HF 124–136",
+    "Öffner 3× 1' · 330 / 313 / 330 W · HF bis 154",
+    "5' locker · 178 W",
+    "Test 13:07 · Ø 332 W · Kadenz 95 · HF Ø 166, max 171 · Abbruch",
+    "Ausfahren 15' · 175 W"
+   ],
+   "coach": "Mutiger Test, aber zu schnell angegangen: 320 W sind exakt die alte FTP, und die Steigerung auf 340 W hat bei 13 Minuten zum Abbruch geführt. Ergebnis: 10' 335 W, 13' 332 W bei HF 166/171. Rechnerisch (Leistungs-Dauer-Modell) wären gleichmäßig gefahrene 20' etwa 320–325 W gewesen, also FTP ≈ 305–310 W – drinnen, im Sitzen. Draußen mit Wiegetritt und Fahrtwind sind 3–5 % mehr realistisch, also ≈ 320 W. Die Kraft ist da, der Test sagt eher: 320 W ist draußen richtig, auf der Rolle etwas hoch."
   }
  },
  "extras": {
