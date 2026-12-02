@@ -66,3 +66,8 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-11-28 14:58 UTC – Prävention (2. Kraft-Einheit, freitags ab KW 50) eingeplant, Plan v6. 18.12. → 19.12. verschoben, 12.03. (vor HM-Test) gestrichen.
 - 2026-11-29 14:32 UTC – 29.11. Langer Lauf importiert: 26,3 km (Soll 22 km flach), 4:49/km, HF 144, km 24 in 4:18. Deutlich über Plan trotz Hüftbeuger-Hinweis.
 - 2026-11-29 15:19 UTC – Anpassung 2026-12-01-1: Bergsprints → Lauf locker 10 km (Hüftbeuger, Entlastungswoche). Athlet will KW 49 bewusst ruhig halten.
+- 2026-12-02 09:50 UTC – Anpassung 2027-03-17-2: Rad Grundlage → FTP-Test 20′ draußen (Rollentest 02.12. im Sitzen abgebrochen, FTP bleibt bis dahin 320 W).
+- 2026-12-02 09:50 UTC – Anpassung 2027-03-18-2: Rad-Pyramide gestrichen (FTP-Test 17.03.).
+- 2026-12-02 09:50 UTC – Anpassung 2027-03-18-1: MP 2× 6 km Do → Fr 19.03.
+- 2026-12-02 09:50 UTC – Anpassung 2027-03-19-1: Lauf locker + Steigerungen Fr → Do 18.03.
+- 2026-12-02 09:50 UTC – Anpassung 2027-03-19-2: Prävention Fr → Do 18.03.

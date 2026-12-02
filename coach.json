@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:49:25.638Z",
+ "updated": "2026-12-02T09:50:33.135Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1564,6 +1564,93 @@
      }
     ]
    }
+  },
+  "2027-03-17-2": {
+   "modNote": "Coach: FTP-Test draußen am Anstieg (Wunsch Athlet): drei Tage nach dem HM-Test, ohne Konflikt mit den Marathon-Schlüsseleinheiten.",
+   "replaced": {
+    "sport": "bike",
+    "title": "FTP-Test 20′ draußen (Anstieg)",
+    "load": "hard",
+    "desc": "Outdoor-Test an einem gleichmäßigen Anstieg mit ≥ 20 min Fahrzeit, Wiegetritt erlaubt. Ausgeruht und gut gegessen. Pacing (Lehre aus dem Rollentest 02.12.): die ersten 10 min bei 310–320 W bleiben, erst ab Minute 12 steigern, die letzten 3 min alles geben. FTP ≈ 95 % des 20-min-Schnitts. Einfahren auf dem Weg zum Anstieg. Stabi A heute nach dem Test oder nur leicht.",
+    "steps": [
+     {
+      "t": "wu",
+      "min": 15,
+      "pct": [
+       50,
+       70
+      ],
+      "label": "Einfahren (Anfahrt, steigernd)"
+     },
+     {
+      "rep": 3,
+      "steps": [
+       {
+        "t": "work",
+        "min": 1,
+        "pct": [
+         100,
+         110
+        ],
+        "label": "Öffner, hohe Kadenz"
+       },
+       {
+        "t": "rec",
+        "min": 1,
+        "pct": [
+         45,
+         55
+        ],
+        "label": "Locker"
+       }
+      ]
+     },
+     {
+      "t": "rec",
+      "min": 5,
+      "pct": [
+       50,
+       60
+      ],
+      "label": "Locker"
+     },
+     {
+      "t": "work",
+      "min": 20,
+      "pct": [
+       100,
+       108
+      ],
+      "label": "20′-Test bergauf – gleichmäßig, letzte 3 min alles"
+     },
+     {
+      "t": "cd",
+      "min": 15,
+      "pct": [
+       45,
+       55
+      ],
+      "label": "Ausfahren"
+     }
+    ]
+   }
+  },
+  "2027-03-18-2": {
+   "modNote": "Coach: Entfällt wegen FTP-Test am Vortag.",
+   "cancelled": true,
+   "cancelReason": "Coach: Entfällt wegen FTP-Test am Vortag."
+  },
+  "2027-03-18-1": {
+   "modNote": "Coach: MP-Lauf einen Tag nach hinten, damit die Beine nach dem FTP-Test erholt sind.",
+   "date": "2027-03-19"
+  },
+  "2027-03-19-1": {
+   "modNote": "Coach: Tausch mit dem MP-Lauf: Lockerer Lauf am Tag nach dem FTP-Test.",
+   "date": "2027-03-18"
+  },
+  "2027-03-19-2": {
+   "modNote": "Coach: Prävention bleibt beim lockeren Lauf.",
+   "date": "2027-03-18"
   }
  }
 }
