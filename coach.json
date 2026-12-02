@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:50:33.135Z",
+ "updated": "2026-12-02T12:36:53.236Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -794,6 +794,22 @@
     "Ausfahren 15' · 175 W"
    ],
    "coach": "Mutiger Test, aber zu schnell angegangen: 320 W sind exakt die alte FTP, und die Steigerung auf 340 W hat bei 13 Minuten zum Abbruch geführt. Ergebnis: 10' 335 W, 13' 332 W bei HF 166/171. Rechnerisch (Leistungs-Dauer-Modell) wären gleichmäßig gefahrene 20' etwa 320–325 W gewesen, also FTP ≈ 305–310 W – drinnen, im Sitzen. Draußen mit Wiegetritt und Fahrtwind sind 3–5 % mehr realistisch, also ≈ 320 W. Die Kraft ist da, der Test sagt eher: 320 W ist draußen richtig, auf der Rolle etwas hoch."
+  },
+  "2026-12-02-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-02",
+   "min": 55,
+   "km": null,
+   "pace": null,
+   "hr": 103,
+   "maxHr": 155,
+   "watts": null,
+   "np": null,
+   "stravaId": "21201078526",
+   "rpe": 4,
+   "note": "Gewichte in der App eingetragen (Wadenheben einbeinig 12 kg).",
+   "coach": "Stabi A nach dem FTP-Test erledigt, RPE 4 – passt. Wadenheben einbeinig mit 12 kg ist eine gute Last, die nächsten Wochen bei 3× 15 bleiben und erst steigern, wenn die letzten Wiederholungen locker gehen. Neu war der Adductor Squeeze: bitte kurz Rückmeldung, wie sich die Adduktoren dabei angefühlt haben."
   }
  },
  "extras": {
