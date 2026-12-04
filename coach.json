@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:19:09.521Z",
+ "updated": "2026-12-04T10:25:03.709Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -830,6 +830,27 @@
     "Spitzen: 1' 505 W (HF 158) auf einem Schotterabschnitt, kurze Rampen 250–360 W"
    ],
    "coach": "Schöne, überwiegend lockere Grundlagenfahrt: Ø 204 W (64 % FTP) bei HF 133 über 2:40 h, bei 0 °C – genau der Bereich, der aerob bringt und kaum ermüdet. Die Rampen mit 250–360 W sind beim Graveln normal. Einziger Ausreißer: eine Minute mit 505 W (HF 158) – das war ein Sprint, nicht Grundlage; zwei Tage nach dem Test und vor dem langen Lauf lieber weglassen. Lauf heute morgen sinnvollerweise gestrichen. Insgesamt mehr Rad-Umfang als geplant (2:40 statt 1:00 h), aber bei der Intensität für Freitag kein Problem – heute viel essen und trinken."
+  },
+  "2026-12-06-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-04",
+   "min": 88,
+   "km": 18.1,
+   "pace": 293,
+   "hr": 138,
+   "maxHr": 148,
+   "watts": null,
+   "np": null,
+   "elev": 24,
+   "stravaId": "21223548517",
+   "laps": [
+    "km 1 · 5:08 · HF 139",
+    "km 2–4 · 5:01–5:03 · HF 136–138",
+    "km 5–12 · 4:49–4:54 · HF 137–139",
+    "km 13–18 · 4:44–4:51 · HF 136–138"
+   ],
+   "coach": "Lehrbuch-Dauerlauf: 18,1 km in Ø 4:53/km bei HF 138 und −4 °C, flach und exakt im Plan (18 km, HF unter 145 – nur ein kurzer Ausschlag auf 148 im ersten km). Besonders stark: in der zweiten Hälfte wurde das Tempo von ~4:52 auf 4:44–4:49 schneller, die HF blieb aber flach bei 136–138 – keinerlei Drift, am Tag nach 2:40 h Gravel. Das zeigt eine sehr gute aerobe Basis. Und diesmal genau so lang wie geplant – genau so soll die Entlastungswoche aussehen."
   }
  },
  "extras": {
