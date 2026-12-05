@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:25:03.709Z",
+ "updated": "2026-12-05T11:25:14.013Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -851,6 +851,28 @@
     "km 13–18 · 4:44–4:51 · HF 136–138"
    ],
    "coach": "Lehrbuch-Dauerlauf: 18,1 km in Ø 4:53/km bei HF 138 und −4 °C, flach und exakt im Plan (18 km, HF unter 145 – nur ein kurzer Ausschlag auf 148 im ersten km). Besonders stark: in der zweiten Hälfte wurde das Tempo von ~4:52 auf 4:44–4:49 schneller, die HF blieb aber flach bei 136–138 – keinerlei Drift, am Tag nach 2:40 h Gravel. Das zeigt eine sehr gute aerobe Basis. Und diesmal genau so lang wie geplant – genau so soll die Entlastungswoche aussehen."
+  },
+  "2026-12-05-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-05",
+   "min": 42,
+   "km": 8.4,
+   "pace": 304,
+   "hr": 138,
+   "maxHr": 145,
+   "watts": null,
+   "np": null,
+   "elev": 73,
+   "stravaId": "21236067775",
+   "laps": [
+    "km 1 · 5:01 · HF 135",
+    "km 2–3 · 5:14–5:24 (bergauf) · HF 138–139",
+    "km 4–5 · 4:41–4:50 · HF 137",
+    "km 6–8 · 4:52–5:12 · HF 138",
+    "Rest 0,4 km bergauf · HF 138"
+   ],
+   "coach": "Sauberer lockerer Lauf am Tag nach dem langen Lauf: 8,4 km mit 73 hm, Ø 5:04/km bei HF 138, Maximum 145 – genau am oberen Rand, nie darüber. Bergauf richtig Tempo rausgenommen statt die HF hochzutreiben – so soll es sein."
   }
  },
  "extras": {
