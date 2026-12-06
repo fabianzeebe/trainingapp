@@ -11,8 +11,10 @@ Marathon hat Vorrang, Rad zum Fitnesserhalt/-aufbau, Gym: Stabi (mittwochs) + ab
   Die App lädt `coach.json` beim Öffnen. Einträge, die der Athlet in der App selbst macht, haben Vorrang.
 - Das Repository ist **öffentlich** (bewusst so entschieden). Keine sensiblen Details (Gesundheit über Trainingsbezug hinaus, Orte, Dritte) in Kommentare schreiben.
 
-## Lokale Änderungen des Athleten („An Coach senden“)
-Verschiebungen, eigene Ist-Werte und Notizen speichert die App nur auf dem iPhone. Der Athlet schickt sie über **Mehr → An Coach senden** (oder Button unter der Woche) als Text in den Chat.
+## Lokale Änderungen des Athleten (Auto-Sync / „An Coach senden“)
+**Auto-Sync (Standard):** Ist in der App unter Mehr → Auto-Sync ein GitHub-Token (fine-grained, nur Contents R/W auf dieses Repo) hinterlegt, schreibt die App wenige Sekunden nach jeder Änderung `coach/app-state.json` direkt auf `main` (Commit „App: Stand synchronisiert“, Feld `source: "app"`, ohne Notizen). Darum **vor jeder Auswertung `git pull`** und **vor jedem Push `git pull --rebase origin main`**, sonst wird der Push abgelehnt. `app-state.json` nicht von Hand bearbeiten.
+
+**Fallback „An Coach senden“:** Verschiebungen, eigene Ist-Werte und Notizen speichert die App nur auf dem iPhone. Der Athlet schickt sie über **Mehr → An Coach senden** (oder Button unter der Woche) als Text in den Chat.
 Text in eine Datei im Scratchpad speichern und `node tools/coach.mjs sync <datei>` ausführen → schreibt `coach/app-state.json` (Verschiebungen/Absagen + Ist-Werte **ohne Notizen**, Repo ist öffentlich). `week`/`day` berücksichtigen diesen Stand automatisch. Notizen nur im Chat lesen, nicht ins Repo übernehmen. Danach committen.
 
 ## Täglicher Abgleich (auf Zuruf oder automatisch gegen 21:30)
@@ -26,7 +28,7 @@ Text in eine Datei im Scratchpad speichern und `node tools/coach.mjs sync <datei
 4. Für Qualitätseinheiten `get_activity_performance` / Runden ansehen: Pace bzw. Watt und HF **pro Intervall** gegen die Vorgaben.
 5. Änderungen als JSON schreiben und mit `node tools/coach.mjs apply <datei>` übernehmen (Format unten). Coach-Kommentar: 1–3 Sätze, konkret (Was war gut, was war zu schnell/langsam, was heißt das für die nächsten Tage).
 6. Bewerten, ob die kommenden Tage angepasst werden müssen (Regeln unten). Kleine Anpassungen direkt umsetzen und im Kommentar begründen.
-7. `npm test`, committen („Coach: Ist-Daten <Datum>“), pushen. Kurze Zusammenfassung an den Athleten.
+7. `npm test`, committen („Coach: Ist-Daten <Datum>“), `git pull --rebase origin main`, pushen. Kurze Zusammenfassung an den Athleten.
 8. Sonntags zusätzlich `weekNote` mit Wochenanalyse (Umfang Soll/Ist, Qualität, Ermüdung, Ausblick).
 
 ## Anpassungsregeln

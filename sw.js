@@ -1,7 +1,7 @@
 // Service Worker: App offline verfügbar machen. Bei Änderungen VERSION erhöhen.
-const VERSION = 'v15';
+const VERSION = 'v16';
 const CACHE = `trainingapp-${VERSION}`;
-const SHELL = ['./', 'index.html', 'styles.css', 'js/app.js', 'js/core.js', 'js/engine.js', 'js/store.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'plan.json', 'coach.json'];
+const SHELL = ['./', 'index.html', 'styles.css', 'js/app.js', 'js/core.js', 'js/engine.js', 'js/store.js', 'js/sync.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'plan.json', 'coach.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));

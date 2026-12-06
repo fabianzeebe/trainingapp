@@ -2,6 +2,7 @@
 import * as C from './core.js';
 import * as E from './engine.js';
 import * as S from './store.js';
+import * as Y from './sync.js';
 
 const { escapeHtml: h } = C;
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -42,8 +43,10 @@ function lastWeight(key, exceptId) {
 }
 const today = () => C.todayStr();
 const A = () => S.athleteOf(app.plan, app.state);
+const syncData = () => Y.payload(app.state, app.plan);
 const save = () => {
   if (!S.saveState(app.state)) toast('⚠️ Speichern fehlgeschlagen – Speicher voll?');
+  Y.schedule(syncData);
 };
 const eff = () => E.effectiveSessions(app.plan, app.state);
 const phaseOf = (d) => app.plan?.phases.find((p) => d >= p.start && d <= p.end) || null;
@@ -475,6 +478,40 @@ function renderReview() {
 }
 
 // ----- Mehr -----
+function syncCard() {
+  const c = Y.config();
+  const fmt = (iso) => {
+    const d = new Date(iso);
+    return `${C.fmtDayMonth(C.fmtDate(d))}, ${d.toTimeString().slice(0, 5)} Uhr`;
+  };
+  if (!c.token)
+    return `<p class="muted small">Schreibt Verschiebungen und Ist-Einträge automatisch ins Repo, damit der Coach sie beim täglichen Abgleich sieht. Notizen bleiben auf dem iPhone. Einmalig einen GitHub-Token eintragen (nur Schreibrecht auf dieses eine Repo):</p>
+    <ol class="steps-list small">
+      <li>github.com → Settings → Developer settings → <b>Fine-grained tokens</b> → Generate new token</li>
+      <li>Repository access: <b>Only select repositories</b> → trainingapp</li>
+      <li>Permissions → Repository → <b>Contents: Read and write</b></li>
+      <li>Token kopieren und hier einfügen</li>
+    </ol>
+    <input class="input" id="sync-token" type="password" autocomplete="off" placeholder="github_pat_…">
+    <button class="btn primary block" id="sync-save-token">Token speichern & synchronisieren</button>`;
+  const status = c.error
+    ? `<p class="small" style="color:var(--bad,#d33)">⚠️ ${h(c.error)}${c.errorAt ? ` (${fmt(c.errorAt)})` : ''}</p>`
+    : `<p class="muted small">✅ Aktiv${c.lastAt ? ` · zuletzt synchronisiert ${fmt(c.lastAt)}` : ''}</p>`;
+  return `${status}
+    <p class="muted small">Änderungen werden wenige Sekunden nach dem Speichern übertragen (ohne Notizen).</p>
+    <div class="btn-row">
+      <button class="btn" id="sync-now">Jetzt synchronisieren</button>
+      <button class="btn" id="sync-remove">Token entfernen</button>
+    </div>`;
+}
+
+async function syncNow(force) {
+  toast('Synchronisiere …');
+  const r = await Y.push({ force, getData: syncData });
+  toast(r.ok ? (r.unchanged ? 'Schon aktuell ✅' : 'Mit Coach synchronisiert ✅') : `⚠️ ${r.error || 'Sync fehlgeschlagen'}`, 3500);
+  if (app.tab === 'more') render();
+}
+
 function renderMore() {
   const a = A();
   const ills = [...(app.state.illnesses || [])].sort((x, y) => y.start.localeCompare(x.start));
@@ -532,8 +569,13 @@ function renderMore() {
   </div>
 
   <div class="card">
+    <h3>🧑‍🏫 Auto-Sync mit Coach</h3>
+    ${syncCard()}
+  </div>
+
+  <div class="card">
     <h3>🧑‍🏫 An Coach senden</h3>
-    <p class="muted small">Verschiebungen, eigene Ist-Werte und Notizen liegen nur auf diesem iPhone. Als Text kopieren und im Chat mit Claude einfügen, damit der Coach sie kennt.</p>
+    <p class="muted small">Verschiebungen, eigene Ist-Werte und Notizen liegen nur auf diesem iPhone. Als Text kopieren und im Chat mit Claude einfügen – nötig für Notizen oder wenn der Auto-Sync nicht eingerichtet ist.</p>
     <button class="btn block" id="send-coach">An Coach senden</button>
   </div>
 
@@ -1119,6 +1161,18 @@ function onViewClick(e) {
   if (id === 'save-settings') return saveSettings();
   if (id === 'export') return doExport();
   if (id === 'send-coach') return openCoachSync();
+  if (id === 'sync-save-token') {
+    const v = $('#sync-token').value.trim();
+    if (!v) return toast('Bitte Token einfügen');
+    Y.setToken(v);
+    return syncNow(true);
+  }
+  if (id === 'sync-now') return syncNow(true);
+  if (id === 'sync-remove') {
+    if (!confirm('Token von diesem iPhone entfernen? Der Auto-Sync stoppt.')) return;
+    Y.setToken(null);
+    return render();
+  }
   if (id === 'reload-plan') return loadPlan(true);
   if (id === 'copy-url') {
     navigator.clipboard?.writeText($('#review-url').textContent).then(() => toast('Link kopiert'));
@@ -1451,13 +1505,14 @@ function init() {
   }
   loadPlan(false);
   S.requestPersistence();
+  if (app.plan) Y.schedule(syncData, 3000);
 
   // Beim Zurückkehren in die App: Tag ggf. gewechselt → neu zeichnen
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible' && app.plan) {
       render();
       loadPlan(false);
-    }
+    } else if (document.visibilityState === 'hidden') Y.flush();
   });
 
   if ('serviceWorker' in navigator) {
