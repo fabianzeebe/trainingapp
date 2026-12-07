@@ -1,7 +1,20 @@
 {
- "at": "2026-12-06T16:49:33.824Z",
+ "at": "2026-12-07T10:27:52.922Z",
+ "source": "app",
  "planVersion": 7,
  "overrides": {
+  "2026-11-14-1": {
+   "date": "2026-11-13"
+  },
+  "2026-11-13-1": {
+   "date": "2026-11-14"
+  },
+  "2026-11-21-1": {
+   "date": "2026-11-20"
+  },
+  "2026-11-20-1": {
+   "date": "2026-11-21"
+  },
   "2026-11-28-1": {
    "date": "2026-11-27"
   },
@@ -16,6 +29,40 @@
   }
  },
  "actuals": {
+  "2026-11-06-2": {
+   "done": true,
+   "date": "2026-11-06",
+   "min": 135,
+   "km": 50.9,
+   "pace": null,
+   "watts": 196,
+   "hr": 129,
+   "rpe": 6,
+   "ts": 1793975252748
+  },
+  "2026-11-13-1": {
+   "done": false,
+   "missed": true,
+   "date": "2026-11-14",
+   "ts": 1794725236451
+  },
+  "2026-11-18-1": {
+   "done": true,
+   "date": "2026-11-18",
+   "min": 50,
+   "km": null,
+   "pace": null,
+   "watts": null,
+   "hr": null,
+   "rpe": null,
+   "weights": {
+    "Goblet Squat": "20",
+    "Hip Thrust (Langhantel)": "50",
+    "Seitliche Ausfallschritte": "20",
+    "Nordic Hamstring Curl (assistiert)": "8"
+   },
+   "ts": 1794989714797
+  },
   "2026-11-24-2": {
    "done": true,
    "date": "2026-11-24",
@@ -66,5 +113,7 @@
    },
    "ts": 1796214942529
   }
- }
+ },
+ "extras": {},
+ "settings": {}
 }
