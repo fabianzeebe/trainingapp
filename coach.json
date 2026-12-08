@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:53:13.621Z",
+ "updated": "2026-12-08T11:28:13.708Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -892,6 +892,32 @@
     "km 4–7 · 4:52–5:00 · HF 137–139"
    ],
    "coach": "Optionaler Lauf trotz Reisetag gemacht – flach auf Sportplatzrunden, Ø 4:58/km bei HF 137, Maximum 143. Gleichmäßig und locker, genau richtig als Abschluss der Entlastungswoche."
+  },
+  "2026-12-08-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-08",
+   "min": 55,
+   "km": 11.6,
+   "pace": 281,
+   "hr": 147,
+   "maxHr": 182,
+   "watts": null,
+   "np": null,
+   "elev": 37,
+   "stravaId": "21271506677",
+   "laps": [
+    "Einlaufen 3 km · 5:00–5:11 · HF 136–138",
+    "1′ (Soll 5K 3:31–3:36) · 3:31 · HF max 178",
+    "2′ (Soll 10K 3:40–3:45) · 3:29 · HF 173 / max 182",
+    "3′ (Soll HM 3:56–4:01) · 3:43 · HF 157",
+    "4′ (Soll HM 3:56–4:01) · 3:44 · HF 168 / max 180",
+    "3′ (Soll HM 3:56–4:01) · 3:34 · HF 162",
+    "2′ (Soll 10K 3:40–3:45) · 3:32 · HF 160",
+    "1′ (Soll 5K 3:31–3:36) · 3:16 · HF 156",
+    "Auslaufen 3 km · 5:12–5:18 · HF 134–140"
+   ],
+   "coach": "Starke Beine, aber zu schnell: Nur der erste 1′-Abschnitt lag im Soll (3:31). Die 2′ liefen 10–15 s/km zu schnell (3:29/3:32 statt 3:40–3:45), die HM-Abschnitte sogar 13–25 s/km (3:34–3:44 statt 3:56–4:01) – der dritte 3′-Block war praktisch 5-km-Tempo, der letzte 1′ in 3:16. Aus einem Fahrtspiel mit Tempowechsel wurde so eine harte Schwelleneinheit (4′ bei HF 168, max 182). Die gute Nachricht: 3′ in 3:43 bei HF 157 zeigt, dass die Schwelle vermutlich schneller ist als die hinterlegten 3:57/km – das prüfen wir in den nächsten Wochen. Bis dahin: Vorgaben einhalten, denn die Wirkung kommt vom Wechsel, nicht vom Maximaltempo, und der lange Lauf am Sonntag soll nicht darunter leiden."
   }
  },
  "extras": {
