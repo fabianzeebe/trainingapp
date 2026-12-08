@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:28:13.708Z",
+ "updated": "2026-12-08T19:05:42.138Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -918,6 +918,25 @@
     "Auslaufen 3 km · 5:12–5:18 · HF 134–140"
    ],
    "coach": "Starke Beine, aber zu schnell: Nur der erste 1′-Abschnitt lag im Soll (3:31). Die 2′ liefen 10–15 s/km zu schnell (3:29/3:32 statt 3:40–3:45), die HM-Abschnitte sogar 13–25 s/km (3:34–3:44 statt 3:56–4:01) – der dritte 3′-Block war praktisch 5-km-Tempo, der letzte 1′ in 3:16. Aus einem Fahrtspiel mit Tempowechsel wurde so eine harte Schwelleneinheit (4′ bei HF 168, max 182). Die gute Nachricht: 3′ in 3:43 bei HF 157 zeigt, dass die Schwelle vermutlich schneller ist als die hinterlegten 3:57/km – das prüfen wir in den nächsten Wochen. Bis dahin: Vorgaben einhalten, denn die Wirkung kommt vom Wechsel, nicht vom Maximaltempo, und der lange Lauf am Sonntag soll nicht darunter leiden."
+  },
+  "2026-12-08-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-08",
+   "min": 50,
+   "km": 26.2,
+   "hr": 130,
+   "maxHr": 138,
+   "watts": 212,
+   "np": null,
+   "elev": 0,
+   "stravaId": "21276292687",
+   "laps": [
+    "Einfahren 7' · 184 W · HF 122",
+    "4× [3' 210 / 220 / 230 W] · HF 128–134",
+    "Ausfahren 7' · 200 W · HF 128"
+   ],
+   "coach": "Genau richtig nach dem harten Fahrtspiel: 50′ Rolle in GA1-Stufen 210–230 W (66–72 % FTP), Ø 212 W bei HF 130 und max 138 – keinerlei Drift über die vier Blöcke. Locker, aber mit Inhalt."
   }
  },
  "extras": {
