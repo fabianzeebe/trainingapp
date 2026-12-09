@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T08:53:20.764Z",
+ "at": "2026-12-09T08:53:34.901Z",
  "source": "app",
  "planVersion": 7,
  "overrides": {
@@ -116,7 +116,7 @@
   "2026-12-09-1": {
    "done": true,
    "date": "2026-12-09",
-   "min": 50,
+   "min": 64,
    "km": null,
    "pace": null,
    "watts": null,
@@ -129,7 +129,7 @@
     "Exzentrisches Wadenheben (langsam ab)": "10kg",
     "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien)": "0kg"
    },
-   "ts": 1796806396763
+   "ts": 1796806411119
   }
  },
  "extras": {},
