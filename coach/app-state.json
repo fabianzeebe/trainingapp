@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T10:27:52.922Z",
+ "at": "2026-12-09T08:53:20.764Z",
  "source": "app",
  "planVersion": 7,
  "overrides": {
@@ -112,6 +112,24 @@
     "Wadenheben einbeinig": "12kg"
    },
    "ts": 1796214942529
+  },
+  "2026-12-09-1": {
+   "done": true,
+   "date": "2026-12-09",
+   "min": 50,
+   "km": null,
+   "pace": null,
+   "watts": null,
+   "hr": null,
+   "rpe": 5,
+   "weights": {
+    "Bulgarian Split Squat": "20kg",
+    "Einbeiniges Kreuzheben (RDL)": "20kg",
+    "Step-ups auf Box (Knie über Hüfte)": "60cm",
+    "Exzentrisches Wadenheben (langsam ab)": "10kg",
+    "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien)": "0kg"
+   },
+   "ts": 1796806396763
   }
  },
  "extras": {},
