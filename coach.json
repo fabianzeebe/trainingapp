@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:54:51.611Z",
+ "updated": "2026-12-09T15:27:57.627Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -953,6 +953,25 @@
    "rpe": 5,
    "note": "Gewichte in der App eingetragen. Adduktoren ohne Beschwerden.",
    "coach": "Stabi B vollständig, RPE 5, Adduktoren unauffällig – gut. Gewichte: Bulgarian Split Squat und einbeiniges RDL je 20 kg, exzentrisches Wadenheben 10 kg, Step-ups auf 60 cm. Die Box ist hoch: Knie über Hüftniveau belastet genau den Hüftbeuger – solange er sich nach Tempoeinheiten meldet, lieber auf ~45–50 cm gehen und dafür langsam und sauber aus dem Gesäß hochdrücken. Gewichte bei BSS/RDL erst steigern, wenn 3× 8 sauber mit 2 Wiederholungen Reserve gehen."
+  },
+  "2026-12-09-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-09",
+   "min": 60,
+   "km": 30.8,
+   "hr": 128,
+   "maxHr": 141,
+   "watts": 208,
+   "np": null,
+   "elev": 0,
+   "stravaId": "21286593305",
+   "laps": [
+    "Einfahren 10' · 176 W · HF 118",
+    "Pyramide 5'/6'/7'/8'/7'/6' · 208 → 218 → 230 → 238 → 228 → 208 W · HF 125–136",
+    "Ausfahren 10' · 185 W · HF 126"
+   ],
+   "coach": "Saubere GA1-Pyramide: Ø 208 W bei HF 128, Spitze 238 W (74 % FTP) bei HF 136 – damit am oberen Rand der Grundlage, aber nicht drüber. Die HF fiel beim Runterstufen sofort wieder (208 W → HF 130), kein Drift. Nach Stabi am Vormittag genau richtig dosiert."
   }
  },
  "extras": {
