@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:05:42.138Z",
+ "updated": "2026-12-09T08:54:51.611Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -937,6 +937,22 @@
     "Ausfahren 7' · 200 W · HF 128"
    ],
    "coach": "Genau richtig nach dem harten Fahrtspiel: 50′ Rolle in GA1-Stufen 210–230 W (66–72 % FTP), Ø 212 W bei HF 130 und max 138 – keinerlei Drift über die vier Blöcke. Locker, aber mit Inhalt."
+  },
+  "2026-12-09-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-09",
+   "min": 64,
+   "km": null,
+   "pace": null,
+   "hr": 114,
+   "maxHr": 151,
+   "watts": null,
+   "np": null,
+   "stravaId": "21282760806",
+   "rpe": 5,
+   "note": "Gewichte in der App eingetragen. Adduktoren ohne Beschwerden.",
+   "coach": "Stabi B vollständig, RPE 5, Adduktoren unauffällig – gut. Gewichte: Bulgarian Split Squat und einbeiniges RDL je 20 kg, exzentrisches Wadenheben 10 kg, Step-ups auf 60 cm. Die Box ist hoch: Knie über Hüftniveau belastet genau den Hüftbeuger – solange er sich nach Tempoeinheiten meldet, lieber auf ~45–50 cm gehen und dafür langsam und sauber aus dem Gesäß hochdrücken. Gewichte bei BSS/RDL erst steigern, wenn 3× 8 sauber mit 2 Wiederholungen Reserve gehen."
   }
  },
  "extras": {
