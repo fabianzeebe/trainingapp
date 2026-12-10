@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:27:57.627Z",
+ "updated": "2026-12-10T12:35:25.704Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -972,6 +972,25 @@
     "Ausfahren 10' · 185 W · HF 126"
    ],
    "coach": "Saubere GA1-Pyramide: Ø 208 W bei HF 128, Spitze 238 W (74 % FTP) bei HF 136 – damit am oberen Rand der Grundlage, aber nicht drüber. Die HF fiel beim Runterstufen sofort wieder (208 W → HF 130), kein Drift. Nach Stabi am Vormittag genau richtig dosiert."
+  },
+  "2026-12-10-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-10",
+   "min": 56,
+   "km": 11.3,
+   "pace": 299,
+   "hr": 138,
+   "maxHr": 144,
+   "watts": null,
+   "np": null,
+   "elev": 28,
+   "stravaId": "21295917192",
+   "laps": [
+    "km 1 · 5:16 · HF 132",
+    "km 2–11 · 4:50–5:05 · HF 136–140"
+   ],
+   "coach": "Genau so: 11,3 km in Ø 4:59/km bei HF 138, Maximum 144 – trotz 20 km/h Wind und gefühlt −2 °C komplett im lockeren Bereich und sehr gleichmäßig. Zwei Tage nach dem schnellen Fahrtspiel ist die HF bei gleicher Pace wie letzte Woche – die Einheit ist gut verdaut. Heute Abend Over-Unders: auf der Rolle Under 285–295 W, Over 320–330 W."
   }
  },
  "extras": {
