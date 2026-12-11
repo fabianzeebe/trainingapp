@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:42:42.365Z",
+ "updated": "2026-12-11T18:22:11.073Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1013,6 +1013,36 @@
     "Ausfahren 10' · 167 W"
    ],
    "coach": "Starke, kontrollierte Einheit: alle 9 Unders bei 292–300 W (≈ 92–94 % FTP), die Overs bei 318–335 W (100–105 %) – und alles durchgezogen, auch der zähe dritte Block mit der letzten Minute bei 335 W und HF 167–169. Die HF stieg von Block zu Block nur um ~4 Schläge, die Erholung in den Pausen war gut (auf ~138). Dass du 300/335 W indoor im Sitzen so sauber fahren kannst, relativiert den abgebrochenen FTP-Test: 320 W als FTP passt auch auf der Rolle. Sehr gute Einheit."
+  },
+  "2026-12-12-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-11",
+   "min": 150,
+   "km": 72.6,
+   "hr": 131,
+   "maxHr": 146,
+   "watts": 208,
+   "np": null,
+   "elev": 256,
+   "stravaId": "21309900054",
+   "laps": [
+    "Einfahren 22' · 179 W · HF 126",
+    "Kadenz-Drills 6× 3' · 96–107 rpm · 224–264 W · HF 133–141",
+    "Grundlage 1:28 h · 210 W · HF 131"
+   ],
+   "coach": "Saubere Grundlage draußen statt Rolle: 72,6 km in 2:30 h (Plan 2:45), Ø 208 W bei HF 131, Maximum 146. Die Kadenz-Drills mit 96–107 rpm gut umgesetzt – zwei Blöcke mit 260–264 W etwas über der Vorgabe (≤240 W), bei hoher Kadenz aber unproblematisch. Bei gefühlt −3,5 °C genau die richtige Intensität vor dem langen Lauf am Sonntag."
+  },
+  "2026-12-11-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-11",
+   "min": 25,
+   "hr": 106,
+   "maxHr": 126,
+   "stravaId": "21310720949",
+   "note": "Alle Übungen ohne Zusatzgewicht, keine Schmerzen.",
+   "coach": "Erste Präventions-Einheit erledigt, ohne Zusatzgewicht und schmerzfrei – genau der richtige Einstieg. In zwei, drei Wochen bei Wadenheben und Tibialis Raises mit leichtem Gewicht steigern; den Copenhagen Plank erst verlängern (Hebel), bevor es mehr Sätze werden."
   }
  },
  "extras": {
