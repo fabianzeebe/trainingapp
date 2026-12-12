@@ -1561,13 +1561,13 @@
    "date": "2026-12-18"
   },
   "2026-12-18-1": {
-   "modNote": "Coach: In Konstanz: lockerer Lauf mit Steigerungen statt langer Ausfahrt.",
+   "modNote": "Coach: Unterwegs: lockerer Lauf mit Steigerungen statt langer Ausfahrt.",
    "date": "2026-12-19"
   },
   "2026-12-19-1": {
-   "modNote": "Coach: Unterwegs ohne Rad (Konstanz/Schweiz bis 02.01.).",
+   "modNote": "Coach: Unterwegs ohne Rad (bis 02.01.).",
    "cancelled": true,
-   "cancelReason": "Coach: Unterwegs ohne Rad (Konstanz/Schweiz bis 02.01.)."
+   "cancelReason": "Coach: Unterwegs ohne Rad (bis 02.01.)."
   },
   "2026-12-19-2": {
    "modNote": "Coach: Koppellauf entfällt mit der Radeinheit.",

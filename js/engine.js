@@ -167,10 +167,12 @@ export function proposeMove(plan, state, sessionId, toDate, today) {
 
 export function applyMoves(plan, state, moves) {
   const orig = new Map(plan.sessions.map((s) => [s.id, s.date]));
+  const ca = state.coach?.adjustments || {};
   state.overrides ||= {};
   for (const m of moves) {
     const o = (state.overrides[m.id] ||= {});
-    if (orig.get(m.id) === m.to) delete o.date;
+    // Basis ist das Datum ohne eigene Änderung – also inkl. Coach-Verschiebung
+    if ((ca[m.id]?.date || orig.get(m.id)) === m.to) delete o.date;
     else o.date = m.to;
     if (!Object.keys(o).length) delete state.overrides[m.id];
   }

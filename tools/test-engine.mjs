@@ -51,6 +51,19 @@ const st4 = { overrides: {}, actuals: {}, illnesses: [] };
 console.log('\nErkältung 2.–3.2.:', applyIllness(plan, st4, { id: 't2', type: 'neck', start: '2027-02-02', end: '2027-02-03' }, A));
 show(st4, '2027-02-01');
 
+// 6) Zurückschieben einer vom Coach verschobenen Einheit auf ihr Plandatum
+{
+  const s0 = plan.sessions[50];
+  const other = s0.date.replace(/\d\d$/, (d) => String(Math.min(28, +d + 1)).padStart(2, '0'));
+  const st5 = { overrides: {}, actuals: {}, illnesses: [], coach: { adjustments: { [s0.id]: { date: other } } } };
+  assert.equal(effectiveSessions(plan, st5).find((x) => x.id === s0.id).date, other);
+  applyMoves(plan, st5, [{ id: s0.id, from: other, to: s0.date }]);
+  assert.equal(effectiveSessions(plan, st5).find((x) => x.id === s0.id).date, s0.date);
+  applyMoves(plan, st5, [{ id: s0.id, from: s0.date, to: other }]);
+  assert.equal(st5.overrides[s0.id], undefined);
+  console.log('\nCoach-Verschiebung zurück auf Plandatum: OK');
+}
+
 const total = plan.sessions.reduce((a, s) => a + sessionTotals(s, A).min, 0);
 console.log('\nGesamtumfang Plan:', Math.round(total / 60), 'h');
 console.log('OK');
