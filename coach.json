@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:22:11.073Z",
+ "updated": "2026-12-12T12:05:43.985Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1043,6 +1043,27 @@
    "stravaId": "21310720949",
    "note": "Alle Übungen ohne Zusatzgewicht, keine Schmerzen.",
    "coach": "Erste Präventions-Einheit erledigt, ohne Zusatzgewicht und schmerzfrei – genau der richtige Einstieg. In zwei, drei Wochen bei Wadenheben und Tibialis Raises mit leichtem Gewicht steigern; den Copenhagen Plank erst verlängern (Hebel), bevor es mehr Sätze werden."
+  },
+  "2026-12-11-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-12",
+   "min": 67,
+   "km": 13.6,
+   "pace": 296,
+   "hr": 139,
+   "maxHr": 156,
+   "watts": null,
+   "np": null,
+   "elev": 34,
+   "stravaId": "21318012659",
+   "note": "Lauf-ABC separat gemacht.",
+   "laps": [
+    "km 1–11 · 4:50–5:11 · HF 136–141",
+    "4× 20s Steigerung · 3:16–3:25/km · Kadenz 176–185",
+    "km 12–13 · 4:58–5:00 · HF 138–140"
+   ],
+   "coach": "Lockerer Lauf wie aus dem Lehrbuch: 13,6 km in Ø 4:56/km bei HF 139 trotz gefühlt −5 °C und Wind. Die Steigerungen genau richtig – 3:16–3:25/km, Kadenz 176–185, schnell aber nicht gesprintet, HF nur kurz auf ~150. Lauf-ABC separat erledigt. Beine frisch für den langen Lauf morgen."
   }
  },
  "extras": {
