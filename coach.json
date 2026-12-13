@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:05:43.985Z",
+ "updated": "2026-12-13T11:32:18.061Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1064,6 +1064,22 @@
     "km 12–13 · 4:58–5:00 · HF 138–140"
    ],
    "coach": "Lockerer Lauf wie aus dem Lehrbuch: 13,6 km in Ø 4:56/km bei HF 139 trotz gefühlt −5 °C und Wind. Die Steigerungen genau richtig – 3:16–3:25/km, Kadenz 176–185, schnell aber nicht gesprintet, HF nur kurz auf ~150. Lauf-ABC separat erledigt. Beine frisch für den langen Lauf morgen."
+  },
+  "2026-12-13-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-13",
+   "min": 134,
+   "km": 26.5,
+   "pace": 304,
+   "hr": 136,
+   "maxHr": 146,
+   "watts": 398,
+   "np": null,
+   "elev": 191,
+   "stravaId": "21329250691",
+   "laps": 27,
+   "coach": "Ein sehr guter langer Lauf: 26,5 km in Ø 5:04/km bei HF 136, nie über 146. Die Pace war sehr gleichmäßig (erste 5 km 5:06–5:18, ab km 10 konstant 4:55–5:05), mit leichtem Negativ-Split, und die HF ist über 2:14 h praktisch nicht angestiegen (km 4: 138, km 26: 136). Auch die Wellen ab km 16 (bis 425–440 W) blieben bei HF ≤146. Diesmal genau im Plan: locker und ohne Tempoverschärfung am Ende. So sieht eine solide aerobe Basis aus. Die 1,5 km über Soll sind unproblematisch."
   }
  },
  "extras": {
@@ -1206,7 +1222,8 @@
   "2026-11-09": "KW 46 (Base 1): Laufen 50,3 km in 5 Läufen (Soll 48; Sa-Lauf ausgelassen, dafür Mo zusätzlich 8 km). Qualität: Fahrtspiel 8×1' souverän (meist 3:27–3:30/km, HF unter Schwelle), langer Lauf 20,8 km ohne HF-Drift und mit schnellerem Schluss – sehr gute aerobe Signale. Die lockeren Läufe liegen jetzt wieder bei ~5:00–5:05/km mit HF 136–138, die Gardasee-Müdigkeit ist raus. Rad 4:18 h (Soll ~5 h nach Absage Di): Grundlage-Pyramide 210 W, Sweet Spot 2×12' punktgenau mit 287 W trotz schlechter Nacht, 2:27 h Grundlage bei 4 °C. Stabi B mit Gewichten erledigt. Belastung insgesamt gut verteilt, keine Ermüdungszeichen. Ausblick KW 47 (53 km): Bergläufe 8×60s am Dienstag, Kraftausdauer am Rad am Donnerstag, langer Lauf 22 km am Sonntag. Hinweis: Läufe bitte nicht zu oft verlängern – die Steigerung kommt über den Plan.",
   "2026-11-16": "KW 47 (Base 2): Laufen 61 km in 5 Läufen (Plan 53, nach Anpassung 49) – Mehrumfang durch Montagslauf und längeres Ein-/Auslaufen bei den Bergläufen. Qualität: Bergläufe 8×60s stark und progressiv (255→289 m), Steigerungen sauber 3:41→3:14/km, langer Lauf 22,1 km ohne HF-Drift. Lockere Läufe jetzt 4:55–5:00/km bei HF 132–139 – deutlich ökonomischer als Anfang November (5:00 bei HF 137–138). Rad 5:45 h (Soll 5,9 h): Grundlage-Pyramide mit weniger Drift als in KW 46, Kraftausdauer wegen Muskelkater mit höherer Kadenz (274–280 W), Gravel-Tempo 276/284 W – wieder über der Vorgabe bei stabiler HF → FTP-Test am Mi 02.12. eingeplant. Stabi C mit Gewichten (Hip Thrust 50 kg), danach leichter Muskelkater. Fazit: sehr gute Woche, keine Ermüdungszeichen, aber zweimal in Folge über dem Laufplan. Ausblick KW 48 (58 km): Mo echter Ruhetag, Di erster Progressionslauf, Do Sweet Spot 2×20', So 24 km wellig. Laufumfang diesmal möglichst nah an 58 km halten.",
   "2026-11-23": "KW 48 (Base 3): Laufen 61,3 km in 4 Läufen (Plan 58). Qualität: erster Progressionslauf punktgenau (Steady 4:31→4:24, MP 4:02/4:02/4:00 bei HF 159–162), langer Lauf 26,3 km in 4:49/km bei HF 144 – sehr gute aerobe Form. Lockere Läufe 4:58/km bei HF 137–138. Rad 4:47 h (Plan 6,3 h; Fr wegen Kälte auf 91′ Rolle gekürzt): Grundlage-Stufen sauber, Sweet Spot 2×20′ mit 290/289 W (HF 149/154). Stabi D erledigt. Auffällig: Hüftbeuger rechts seit Mittwoch spürbar, zieht in den vorderen Oberschenkel (Rectus femoris) – Steigerungen am Samstag ausgelassen, langer Lauf aber deutlich länger und welliger als die vereinbarten 22 km flach. Drei Wochen in Folge über dem Laufplan (61 / 61 / 61 km). Ausblick KW 49 (Entlastung, ~46 km): Bergsprints Di nur bei beschwerdefreier Hüfte, FTP-Test Mi 02.12., langer Lauf Fr 04.12. 18 km, Sa/So locker unterwegs. Bitte diese Woche wirklich entlasten – das ist die Woche, in der die Form der letzten drei Wochen ankommt.",
-  "2026-11-30": "KW 49 (Entlastung): Laufen 45,2 km in 4 Läufen (Plan 45) – erstmals seit vier Wochen exakt im Plan. Alle Läufe locker und diszipliniert: Ø 4:53–5:04/km bei HF 137–138, nie über 145 (bis auf 148 kurz im ersten km am Freitag). Highlight: langer Lauf 18,1 km bei −4 °C, zweite Hälfte schneller (4:44–4:51) bei unveränderter HF 136–138 – kein Drift, am Tag nach 2:40 h Gravel. Rad 3:33 h (Plan 4,1 h): FTP-Test auf der Rolle im Sitzen nach 13′ bei Ø 332 W abgebrochen (zu schnell angegangen); Schätzung FTP drinnen ~305–310 W, draußen ~320 W → FTP bleibt 320 W, auf der Rolle Schwelle/VO2max 3–5 % niedriger fahren; Outdoor-Test am Anstieg für Mi 17.03.2027 eingeplant. Gravel 2:40 h Ø 204 W / HF 133 statt 60′ Rolle, Lauf am Do dafür gestrichen. Stabi A erledigt, Adductor Squeeze neu in alle Stabi-Programme. Beschwerden: Ziehen in der rechten Leiste eher Adduktoren als Hüftbeuger – mit Mobility, Aktivierung und Squeeze im Lauf der Woche beschwerdefrei. Ausblick KW 50 (~60 km Lauf, 5,8 h Rad): Di Pyramiden-Fahrtspiel, Do Over-Unders auf dem Rad (Rolle: ~3–5 % unter Vorgabe), Fr neu die Präventions-Einheit (Copenhagen kurzer Hebel), So langer Lauf 25 km. Ziel: Umfang wieder hoch, aber diesmal im Plan bleiben."
+  "2026-11-30": "KW 49 (Entlastung): Laufen 45,2 km in 4 Läufen (Plan 45) – erstmals seit vier Wochen exakt im Plan. Alle Läufe locker und diszipliniert: Ø 4:53–5:04/km bei HF 137–138, nie über 145 (bis auf 148 kurz im ersten km am Freitag). Highlight: langer Lauf 18,1 km bei −4 °C, zweite Hälfte schneller (4:44–4:51) bei unveränderter HF 136–138 – kein Drift, am Tag nach 2:40 h Gravel. Rad 3:33 h (Plan 4,1 h): FTP-Test auf der Rolle im Sitzen nach 13′ bei Ø 332 W abgebrochen (zu schnell angegangen); Schätzung FTP drinnen ~305–310 W, draußen ~320 W → FTP bleibt 320 W, auf der Rolle Schwelle/VO2max 3–5 % niedriger fahren; Outdoor-Test am Anstieg für Mi 17.03.2027 eingeplant. Gravel 2:40 h Ø 204 W / HF 133 statt 60′ Rolle, Lauf am Do dafür gestrichen. Stabi A erledigt, Adductor Squeeze neu in alle Stabi-Programme. Beschwerden: Ziehen in der rechten Leiste eher Adduktoren als Hüftbeuger – mit Mobility, Aktivierung und Squeeze im Lauf der Woche beschwerdefrei. Ausblick KW 50 (~60 km Lauf, 5,8 h Rad): Di Pyramiden-Fahrtspiel, Do Over-Unders auf dem Rad (Rolle: ~3–5 % unter Vorgabe), Fr neu die Präventions-Einheit (Copenhagen kurzer Hebel), So langer Lauf 25 km. Ziel: Umfang wieder hoch, aber diesmal im Plan bleiben.",
+  "2026-12-07": "KW 50: Laufen 63,0 km in 4 Läufen (Plan 60), Rad 5:24 h (Plan 5,8 h), Stabi B und die erste Präventions-Einheit erledigt. Qualität: Das Pyramiden-Fahrtspiel am Di lief deutlich zu schnell (HM-Abschnitte 3:34–3:44 statt 3:56–4:01) und war damit eher eine Schwelleneinheit. Es deutet aber darauf hin, dass die Laufschwelle schneller ist als 3:57/km, das prüfen wir mit den Cruise Intervals am Di. Over-Unders am Do auf der Rolle sehr kontrolliert (Unders 292–300 W, Overs 318–335 W), damit passt FTP 320 W auch drinnen. Alle lockeren Einheiten diszipliniert: Läufe 4:56–4:59/km bei HF 138–139, Rad GA1 bei HF 128–131, Gravel 2:30 h Ø 208 W. Langer Lauf 26,5 km in 5:04/km bei HF 136 ohne Drift, der beste lange Lauf bisher. Adduktoren nach dem Fahrtspiel kurz spürbar, danach bei Stabi, Prävention und allen Läufen beschwerdefrei. Ausblick KW 51 (~66 km Lauf): Di Cruise Intervals 5× 1 km an der Schwelle (3:55–3:59, nicht schneller!), Do 90′ Rad als letzte Radeinheit vor der Schweiz, Fr der vorgezogene lange Lauf 26 km mit Steady-Finish, Prävention danach mit Abstand. Ab Sa unterwegs ohne Rad."
  },
  "adjustments": {
   "2026-11-03-1": {

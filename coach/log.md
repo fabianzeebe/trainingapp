@@ -71,4 +71,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-02 09:50 UTC – Anpassung 2027-03-18-1: MP 2× 6 km Do → Fr 19.03.
 - 2026-12-02 09:50 UTC – Anpassung 2027-03-19-1: Lauf locker + Steigerungen Fr → Do 18.03.
 - 2026-12-02 09:50 UTC – Anpassung 2027-03-19-2: Prävention Fr → Do 18.03.
-- 2026-12-03 15:19 UTC – Anpassung 2026-12-03-1: Lauf locker 7,5 km gestrichen (Gravel 2:40 h statt Rad 60').
+- 2026-12-03 15:19 UTC – Anpassung 2026-12-03-1: Lauf locker 7,5 km gestrichen (Gravel 2:40 h statt Rad 60').- 2026-12-13 11:32 UTC – 13.12. Langer Lauf importiert: 26,5 km (Soll 25), 5:04/km, HF 136 (max 146), kein Drift. Wochenanalyse KW 50 geschrieben.
