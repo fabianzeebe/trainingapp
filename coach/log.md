@@ -72,3 +72,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-02 09:50 UTC – Anpassung 2027-03-19-1: Lauf locker + Steigerungen Fr → Do 18.03.
 - 2026-12-02 09:50 UTC – Anpassung 2027-03-19-2: Prävention Fr → Do 18.03.
 - 2026-12-03 15:19 UTC – Anpassung 2026-12-03-1: Lauf locker 7,5 km gestrichen (Gravel 2:40 h statt Rad 60').- 2026-12-13 11:32 UTC – 13.12. Langer Lauf importiert: 26,5 km (Soll 25), 5:04/km, HF 136 (max 146), kein Drift. Wochenanalyse KW 50 geschrieben.
+- 2026-12-15 08:14 UTC – 15.12. Cruise Intervals 5× 1 km importiert: 3:50–3:52/km bei HF 158–159 (max 163), kein Drift. Hinweis auf schnellere Schwelle (~3:48–3:50); Zonen-Anpassung vorgeschlagen, wartet auf Zustimmung.

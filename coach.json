@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:32:18.061Z",
+ "updated": "2026-12-15T08:14:09.917Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1080,6 +1080,22 @@
    "stravaId": "21329250691",
    "laps": 27,
    "coach": "Ein sehr guter langer Lauf: 26,5 km in Ø 5:04/km bei HF 136, nie über 146. Die Pace war sehr gleichmäßig (erste 5 km 5:06–5:18, ab km 10 konstant 4:55–5:05), mit leichtem Negativ-Split, und die HF ist über 2:14 h praktisch nicht angestiegen (km 4: 138, km 26: 136). Auch die Wellen ab km 16 (bis 425–440 W) blieben bei HF ≤146. Diesmal genau im Plan: locker und ohne Tempoverschärfung am Ende. So sieht eine solide aerobe Basis aus. Die 1,5 km über Soll sind unproblematisch."
+  },
+  "2026-12-15-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-15",
+   "min": 60,
+   "km": 12.5,
+   "pace": 286,
+   "hr": 144,
+   "maxHr": 163,
+   "watts": 413,
+   "np": null,
+   "elev": 26,
+   "stravaId": "21350854274",
+   "laps": 17,
+   "coach": "Kontrolliert und aufschlussreich: 5× 1 km in 3:52 / 3:50 / 3:50 / 3:51 / 3:51 (Soll 3:55–3:59), also 4–7 s/km schneller als vorgegeben. Entscheidend ist die HF: Ø 158 / 159 / 159 / 158 / 159, max 163, also unter dem Schwellenbereich (164–171), und von Wiederholung 2 bis 5 ohne jeden Anstieg. Die Pace war extrem gleichmäßig (230–232 s), Kadenz 174–176, und in den kurzen Trabpausen ging die HF gut runter. Das bestätigt den Eindruck vom Fahrtspiel: 3:50/km ist für dich derzeit knapp unter der Schwelle, die hinterlegten 3:57 sind zu langsam. Anders als beim Fahrtspiel war das hier kein Überziehen, sondern eine saubere Schwelleneinheit mit Reserve."
   }
  },
  "extras": {
