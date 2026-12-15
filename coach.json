@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:14:09.917Z",
+ "updated": "2026-12-15T14:09:09.441Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1096,6 +1096,21 @@
    "stravaId": "21350854274",
    "laps": 17,
    "coach": "Kontrolliert und aufschlussreich: 5× 1 km in 3:52 / 3:50 / 3:50 / 3:51 / 3:51 (Soll 3:55–3:59), also 4–7 s/km schneller als vorgegeben. Entscheidend ist die HF: Ø 158 / 159 / 159 / 158 / 159, max 163, also unter dem Schwellenbereich (164–171), und von Wiederholung 2 bis 5 ohne jeden Anstieg. Die Pace war extrem gleichmäßig (230–232 s), Kadenz 174–176, und in den kurzen Trabpausen ging die HF gut runter. Das bestätigt den Eindruck vom Fahrtspiel: 3:50/km ist für dich derzeit knapp unter der Schwelle, die hinterlegten 3:57 sind zu langsam. Anders als beim Fahrtspiel war das hier kein Überziehen, sondern eine saubere Schwelleneinheit mit Reserve."
+  },
+  "2026-12-15-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-15",
+   "min": 47,
+   "km": 23.1,
+   "hr": 127,
+   "maxHr": 136,
+   "watts": 199,
+   "np": null,
+   "elev": 0,
+   "stravaId": "21354153647",
+   "laps": 4,
+   "coach": "Saubere Grundlage nach den Cruise Intervals: 10′ Einrollen (144 W), dann 15′ bei 218 W (HF 131) und 15′ bei 229 W (HF 134), knapp unter der 230-W-Obergrenze und ohne HF-Drift, dazu 5′ Ausrollen. Ø 199 W bei HF 127, max 136. Genau richtig dosiert."
   }
  },
  "extras": {
