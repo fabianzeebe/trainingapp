@@ -1,7 +1,7 @@
 {
  "planId": "hamburg-2027",
- "version": 7,
- "generated": "2026-12-01",
+ "version": 8,
+ "generated": "2026-12-15",
  "goal": {
   "name": "Haspa Marathon Hamburg",
   "date": "2027-04-25",
@@ -11,7 +11,7 @@
  "athlete": {
   "ftp": 320,
   "weight": 79,
-  "thrPace": 237,
+  "thrPace": 230,
   "lthr": 169,
   "hrMax": 188,
   "mpPace": 241
@@ -81,7 +81,7 @@
    "phase": "base",
    "deload": false,
    "focus": "Aerobe Basis: Laufumfang langsam steigern, erste lockere Fahrtspiele, Rad Sweet Spot.",
-   "runKm": 48,
+   "runKm": 49,
    "bikeH": 6
   },
   {
@@ -113,7 +113,7 @@
    "phase": "base",
    "deload": false,
    "focus": "Fahrtspiel-Pyramide und Over-Unders: Tempowechsel lernen.",
-   "runKm": 60,
+   "runKm": 61,
    "bikeH": 5.8
   },
   {
@@ -169,7 +169,7 @@
    "phase": "build1",
    "deload": true,
    "focus": "Entlastungswoche. Kurze schnelle 400er halten die Spritzigkeit.",
-   "runKm": 60,
+   "runKm": 61,
    "bikeH": 3.8
   },
   {
@@ -5216,7 +5216,7 @@
     {
      "t": "easy",
      "zone": "E",
-     "km": 11.5,
+     "km": 11,
      "label": "Locker"
     }
    ]

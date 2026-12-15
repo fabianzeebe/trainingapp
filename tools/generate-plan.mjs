@@ -9,10 +9,11 @@ import { addDays, sessionTotals, DEFAULT_ATHLETE } from '../js/core.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // mpPace: Zielpace Marathon (Sub 2:50 → 4:01/km). Steuert die MP-Zone in allen Einheiten.
-const A = { ...DEFAULT_ATHLETE, mpPace: 241 };
+// thrPace: Laufschwelle 3:50/km (ab 15.12.2026, Cruise Intervals 5× 1 km in 3:50 bei HF 158–159).
+const A = { ...DEFAULT_ATHLETE, thrPace: 230, mpPace: 241 };
 
 const PLAN_ID = 'hamburg-2027';
-const VERSION = 7;
+const VERSION = 8;
 const START = '2026-11-02';
 
 const PHASES = {
