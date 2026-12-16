@@ -57,3 +57,5 @@ Text in eine Datei im Scratchpad speichern und `node tools/coach.mjs sync <datei
 ]
 ```
 `pace` in Sekunden/km, `min` in Minuten, `km` in km. Bei Stabi optional `"weights": { "Bulgarian Split Squat": "20 kg KB" }` – Schlüssel = Übungsname vor „ – “ (wie in `tools/library.mjs`); die App zeigt den letzten Wert bei der nächsten gleichen Übung als „zuletzt …“. Für `expr` stehen `RUN`, `BIKE`, `gym` aus `tools/library.mjs` zur Verfügung.
+
+**Gym-Einheiten:** Maßgeblich sind die Übungen aus dem Plan (`tools/library.mjs`) und die Angaben des Athleten bzw. die Gewichte aus der App. Die Übungsnamen, die Strava automatisch erkennt, sind oft falsch (z. B. „stehende Hüftabduktion“ statt Adductor Squeeze) – aus Strava nur Dauer, HF und RPE übernehmen.
