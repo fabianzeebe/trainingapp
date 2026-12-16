@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:06:05.670Z",
+ "updated": "2026-12-16T17:48:40.919Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1122,6 +1122,21 @@
    "stravaId": "21363234409",
    "rpe": 4,
    "coach": "Stabi C vollständig, RPE 4. Gewichte: Goblet Squat 20 kg, Hip Thrust 50 kg (diesmal an der Maschine), seitliche Ausfallschritte 16 kg statt 20 kg, Beincurls am Gerät 10 kg je Bein × 10. Die Reduktion bei den seitlichen Ausfallschritten ist richtig: Sie belasten genau die Adduktoren, und saubere Technik mit tiefer Hüfte ist dort wichtiger als Gewicht. Erst wieder steigern, wenn 3× 8 bei 16 kg locker und schmerzfrei gehen. Hip Thrust: Maschinen-Kilo sind nicht mit der Langhantel vergleichbar, daher ist 50 kg als Startwert an der Maschine gut. Nächstes Mal 55–60 kg, solange 3× 10 mit 2 Wiederholungen Reserve und voller Hüftstreckung oben gehen. Beincurls einbeinig sind ein guter Nordic-Ersatz, die Rückführung langsam machen (3 s)."
+  },
+  "2026-12-16-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-16",
+   "min": 151,
+   "km": 77.1,
+   "hr": 139,
+   "maxHr": 164,
+   "watts": 223,
+   "np": null,
+   "elev": 427,
+   "stravaId": "21367403681",
+   "laps": 1,
+   "coach": "Statt 60′ Rolle 2:31 h draußen (77 km, 427 hm), Ø 223 W bei HF 139. Der Großteil war echte Grundlage (230–250 W bei HF 135–142). Dazu kamen mehrere schnelle Abschnitte über 4–5 km bei 300–320 W und HF 157–162, also an der FTP, dazu ein Sprint mit 766 W. Beste 5′ 329 W, beste 20′ 249 W. Damit war es keine lockere Grundlage, sondern eine mittelschwere lange Ausfahrt. Als letzte Draußen-Fahrt des Jahres bei 8 °C und Sonne absolut nachvollziehbar, und die Werte zeigen eine sehr gute Form. Der Rad-Wochenumfang (Plan 3:15 h) ist damit schon erreicht, deshalb wird die Rolle am Do gekürzt."
   }
  },
  "extras": {
@@ -1596,21 +1611,21 @@
    "date": "2026-12-04"
   },
   "2026-12-17-2": {
-   "modNote": "Coach: Statt 40/20: am Freitag kommt der lange Lauf vorgezogen – daher nur Grundlage, dafür etwas länger (danach 2 Wochen ohne Rad).",
+   "modNote": "Coach: Mi statt 60′ Rolle 2:31 h draußen mit Tempo-Abschnitten – Rad-Wochenumfang erreicht. Do nur noch 45′ locker (optional), damit der lange Lauf am Fr frisch angegangen wird.",
    "replaced": {
     "sport": "bike",
-    "title": "Rad Grundlage 90′ (letzte Radeinheit vor der Schweiz)",
+    "title": "Rad locker 45′ (optional, letzte Radeinheit vor der Schweiz)",
     "load": "easy",
-    "desc": "Ruhige Grundlage, gleichmäßig treten, Kadenz 85–95. Locker genug, dass der Lauf am nächsten Tag nicht leidet.",
+    "desc": "Nur Beine lockern nach der langen Ausfahrt am Mittwoch: sehr ruhig, max. 210 W, Kadenz 85–95. Wenn sich die Beine schwer anfühlen: weglassen – der lange Lauf am Freitag hat Vorrang.",
     "steps": [
      {
       "t": "easy",
-      "min": 90,
+      "min": 45,
       "pct": [
-       62,
-       72
+       55,
+       65
       ],
-      "label": "Grundlage"
+      "label": "Locker"
      }
     ]
    }

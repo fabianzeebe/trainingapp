@@ -76,3 +76,5 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-15 08:17 UTC – Laufschwelle 3:57 → 3:50/km (Athlet zugestimmt), Plan v8. MP bleibt 4:01, LTHR 169 unverändert.
 - 2026-12-15 14:09 UTC – 15.12. Rad Grundlage 47′ (Rolle) importiert: Ø 199 W, HF 127.
 - 2026-12-16 09:06 UTC – 16.12. Stabi C importiert (57′, RPE 4). Seitliche Ausfallschritte 16 kg (Technik), Hip Thrust Maschine 50 kg, Beincurls Gerät 10 kg/Bein.
+
+- 2026-12-16 17:48 UTC – Anpassung 2026-12-17-2: Rad 90′ Grundlage → 45′ locker optional (Mi 2:31 h draußen statt 60′).- 2026-12-16 17:48 UTC – 16.12. Rad draußen 2:31 h importiert: 77 km, Ø 223 W, HF 139 (max 164), mehrere FTP-nahe Abschnitte (statt 60′ Rolle). Do-Rad auf 45′ locker optional gekürzt. Do-Lauf nachmittags, Rolle vormittags (Athlet).
