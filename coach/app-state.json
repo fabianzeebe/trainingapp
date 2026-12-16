@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T09:16:15.857Z",
+ "at": "2026-12-16T09:02:36.209Z",
  "source": "app",
  "planVersion": 8,
  "overrides": {
@@ -133,6 +133,23 @@
     "Adductor Squeeze (Rückenlage, Ball/Kissen zwischen den Knien)": "0kg"
    },
    "ts": 1796806411119
+  },
+  "2026-12-16-1": {
+   "done": true,
+   "date": "2026-12-16",
+   "min": 50,
+   "km": null,
+   "pace": null,
+   "watts": null,
+   "hr": null,
+   "rpe": 4,
+   "weights": {
+    "Goblet Squat": "20kg",
+    "Hip Thrust (Langhantel)": "50kg",
+    "Seitliche Ausfallschritte": "16kg",
+    "Nordic Hamstring Curl (assistiert)": "10kg"
+   },
+   "ts": 1797411752204
   }
  },
  "extras": {},
