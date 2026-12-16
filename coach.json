@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:09:09.441Z",
+ "updated": "2026-12-16T09:06:05.670Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1111,6 +1111,17 @@
    "stravaId": "21354153647",
    "laps": 4,
    "coach": "Saubere Grundlage nach den Cruise Intervals: 10′ Einrollen (144 W), dann 15′ bei 218 W (HF 131) und 15′ bei 229 W (HF 134), knapp unter der 230-W-Obergrenze und ohne HF-Drift, dazu 5′ Ausrollen. Ø 199 W bei HF 127, max 136. Genau richtig dosiert."
+  },
+  "2026-12-16-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-16",
+   "min": 57,
+   "hr": 114,
+   "maxHr": 156,
+   "stravaId": "21363234409",
+   "rpe": 4,
+   "coach": "Stabi C vollständig, RPE 4. Gewichte: Goblet Squat 20 kg, Hip Thrust 50 kg (diesmal an der Maschine), seitliche Ausfallschritte 16 kg statt 20 kg, Beincurls am Gerät 10 kg je Bein × 10. Die Reduktion bei den seitlichen Ausfallschritten ist richtig: Sie belasten genau die Adduktoren, und saubere Technik mit tiefer Hüfte ist dort wichtiger als Gewicht. Erst wieder steigern, wenn 3× 8 bei 16 kg locker und schmerzfrei gehen. Hip Thrust: Maschinen-Kilo sind nicht mit der Langhantel vergleichbar, daher ist 50 kg als Startwert an der Maschine gut. Nächstes Mal 55–60 kg, solange 3× 10 mit 2 Wiederholungen Reserve und voller Hüftstreckung oben gehen. Beincurls einbeinig sind ein guter Nordic-Ersatz, die Rückführung langsam machen (3 s)."
   }
  },
  "extras": {

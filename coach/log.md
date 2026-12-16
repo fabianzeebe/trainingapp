@@ -75,3 +75,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-15 08:14 UTC – 15.12. Cruise Intervals 5× 1 km importiert: 3:50–3:52/km bei HF 158–159 (max 163), kein Drift. Hinweis auf schnellere Schwelle (~3:48–3:50); Zonen-Anpassung vorgeschlagen, wartet auf Zustimmung.
 - 2026-12-15 08:17 UTC – Laufschwelle 3:57 → 3:50/km (Athlet zugestimmt), Plan v8. MP bleibt 4:01, LTHR 169 unverändert.
 - 2026-12-15 14:09 UTC – 15.12. Rad Grundlage 47′ (Rolle) importiert: Ø 199 W, HF 127.
+- 2026-12-16 09:06 UTC – 16.12. Stabi C importiert (57′, RPE 4). Seitliche Ausfallschritte 16 kg (Technik), Hip Thrust Maschine 50 kg, Beincurls Gerät 10 kg/Bein.
