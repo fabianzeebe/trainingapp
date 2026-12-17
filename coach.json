@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:48:40.919Z",
+ "updated": "2026-12-17T19:37:59.173Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1137,6 +1137,22 @@
    "stravaId": "21367403681",
    "laps": 1,
    "coach": "Statt 60′ Rolle 2:31 h draußen (77 km, 427 hm), Ø 223 W bei HF 139. Der Großteil war echte Grundlage (230–250 W bei HF 135–142). Dazu kamen mehrere schnelle Abschnitte über 4–5 km bei 300–320 W und HF 157–162, also an der FTP, dazu ein Sprint mit 766 W. Beste 5′ 329 W, beste 20′ 249 W. Damit war es keine lockere Grundlage, sondern eine mittelschwere lange Ausfahrt. Als letzte Draußen-Fahrt des Jahres bei 8 °C und Sonne absolut nachvollziehbar, und die Werte zeigen eine sehr gute Form. Der Rad-Wochenumfang (Plan 3:15 h) ist damit schon erreicht, deshalb wird die Rolle am Do gekürzt."
+  },
+  "2026-12-17-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-17",
+   "min": 57,
+   "km": 10.6,
+   "pace": 320,
+   "hr": 127,
+   "maxHr": 137,
+   "watts": 366,
+   "np": null,
+   "elev": 20,
+   "stravaId": "21379135404",
+   "laps": 11,
+   "coach": "Sehr ruhiger Lauf in Begleitung: 10,6 km in Ø 5:20/km bei HF 127, nie über 137, sehr gleichmäßig (5:12–5:26). Etwas langsamer als dein übliches Locker-Tempo, aber nach der langen Ausfahrt gestern und vor dem langen Lauf morgen genau richtig: echte Regeneration. Die Rolle am Vormittag weggelassen, das ist gut so."
   }
  },
  "extras": {
@@ -1611,24 +1627,9 @@
    "date": "2026-12-04"
   },
   "2026-12-17-2": {
-   "modNote": "Coach: Mi statt 60′ Rolle 2:31 h draußen mit Tempo-Abschnitten – Rad-Wochenumfang erreicht. Do nur noch 45′ locker (optional), damit der lange Lauf am Fr frisch angegangen wird.",
-   "replaced": {
-    "sport": "bike",
-    "title": "Rad locker 45′ (optional, letzte Radeinheit vor der Schweiz)",
-    "load": "easy",
-    "desc": "Nur Beine lockern nach der langen Ausfahrt am Mittwoch: sehr ruhig, max. 210 W, Kadenz 85–95. Wenn sich die Beine schwer anfühlen: weglassen – der lange Lauf am Freitag hat Vorrang.",
-    "steps": [
-     {
-      "t": "easy",
-      "min": 45,
-      "pct": [
-       55,
-       65
-      ],
-      "label": "Locker"
-     }
-    ]
-   }
+   "modNote": "Coach: Rolle weggelassen (Mi 2:31 h draußen, Rad-Wochenumfang erreicht) – Beine frisch für den langen Lauf am Fr.",
+   "cancelled": true,
+   "cancelReason": "Coach: Rolle weggelassen (Mi 2:31 h draußen, Rad-Wochenumfang erreicht) – Beine frisch für den langen Lauf am Fr."
   },
   "2026-12-20-1": {
    "modNote": "Coach: Langer Lauf vorgezogen: 20.12. Reisetag in die Schweiz, 18.12. noch zu Hause.",
