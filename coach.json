@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:37:59.173Z",
+ "updated": "2026-12-18T09:13:50.219Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1153,6 +1153,22 @@
    "stravaId": "21379135404",
    "laps": 11,
    "coach": "Sehr ruhiger Lauf in Begleitung: 10,6 km in Ø 5:20/km bei HF 127, nie über 137, sehr gleichmäßig (5:12–5:26). Etwas langsamer als dein übliches Locker-Tempo, aber nach der langen Ausfahrt gestern und vor dem langen Lauf morgen genau richtig: echte Regeneration. Die Rolle am Vormittag weggelassen, das ist gut so."
+  },
+  "2026-12-20-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-18",
+   "min": 127,
+   "km": 25.9,
+   "pace": 294,
+   "hr": 139,
+   "maxHr": 159,
+   "watts": 399,
+   "np": null,
+   "elev": 63,
+   "stravaId": "21385588706",
+   "laps": 28,
+   "coach": "Starker langer Lauf: 25,9 km in 2:07 h. Die ersten 18,6 km locker in 4:58–5:10/km bei HF 133–141, ohne Drift, die HF sank in der zweiten Hälfte sogar leicht. Dann das Steady-Finish über 4,8 km in ~20′: 4:17 / 4:16 / 4:13 / 4:08 / 4:04 (letzte 770 m) bei HF 148 / 149 / 151 / 154 / 155 (max 159). Die ersten drei Kilometer lagen genau im Soll (4:15–4:29, HF 147–155). Die letzten 1,8 km waren mit 4:04–4:08 schon fast Marathontempo, die HF stieg auf die Obergrenze. Das ist eine leichte Verschärfung, aber kontrolliert und nach 2 h im Wald noch sehr gute Mechanik (Kadenz 170–172). Danach 2 km locker ausgelaufen. Insgesamt die beste Form bisher: 4:13/km steady bei HF ~150 nach 20 km zeigt, dass Sub 2:50 realistisch ist."
   }
  },
  "extras": {

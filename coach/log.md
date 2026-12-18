@@ -80,3 +80,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-16 17:48 UTC – Anpassung 2026-12-17-2: Rad 90′ Grundlage → 45′ locker optional (Mi 2:31 h draußen statt 60′).- 2026-12-16 17:48 UTC – 16.12. Rad draußen 2:31 h importiert: 77 km, Ø 223 W, HF 139 (max 164), mehrere FTP-nahe Abschnitte (statt 60′ Rolle). Do-Rad auf 45′ locker optional gekürzt. Do-Lauf nachmittags, Rolle vormittags (Athlet).
 
 - 2026-12-17 19:37 UTC – Anpassung 2026-12-17-2: Rad locker 45′ optional nicht gefahren.- 2026-12-17 19:37 UTC – 17.12. Lauf locker importiert: 10,6 km, 5:20/km, HF 127 (max 137). Rolle nicht gefahren (abgesagt).
+- 2026-12-18 09:13 UTC – 18.12. Langer Lauf 25,9 km importiert: 18,6 km locker ~5:03 HF 133–141, Steady 4,8 km 4:17→4:04 bei HF 148→155 (max 159). Letzte 1,8 km schneller als Soll.
