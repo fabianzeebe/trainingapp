@@ -81,3 +81,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 
 - 2026-12-17 19:37 UTC – Anpassung 2026-12-17-2: Rad locker 45′ optional nicht gefahren.- 2026-12-17 19:37 UTC – 17.12. Lauf locker importiert: 10,6 km, 5:20/km, HF 127 (max 137). Rolle nicht gefahren (abgesagt).
 - 2026-12-18 09:13 UTC – 18.12. Langer Lauf 25,9 km importiert: 18,6 km locker ~5:03 HF 133–141, Steady 4,8 km 4:17→4:04 bei HF 148→155 (max 159). Letzte 1,8 km schneller als Soll.
+- 2026-12-18 14:58 UTC – 18.12. Prävention importiert (25′, RPE 4, ohne Gewicht; App-Eintrag maßgeblich).

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:13:50.219Z",
+ "updated": "2026-12-18T14:58:32.916Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1169,6 +1169,15 @@
    "stravaId": "21385588706",
    "laps": 28,
    "coach": "Starker langer Lauf: 25,9 km in 2:07 h. Die ersten 18,6 km locker in 4:58–5:10/km bei HF 133–141, ohne Drift, die HF sank in der zweiten Hälfte sogar leicht. Dann das Steady-Finish über 4,8 km in ~20′: 4:17 / 4:16 / 4:13 / 4:08 / 4:04 (letzte 770 m) bei HF 148 / 149 / 151 / 154 / 155 (max 159). Die ersten drei Kilometer lagen genau im Soll (4:15–4:29, HF 147–155). Die letzten 1,8 km waren mit 4:04–4:08 schon fast Marathontempo, die HF stieg auf die Obergrenze. Das ist eine leichte Verschärfung, aber kontrolliert und nach 2 h im Wald noch sehr gute Mechanik (Kadenz 170–172). Danach 2 km locker ausgelaufen. Insgesamt die beste Form bisher: 4:13/km steady bei HF ~150 nach 20 km zeigt, dass Sub 2:50 realistisch ist."
+  },
+  "2026-12-18-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-18",
+   "min": 25,
+   "stravaId": "21388431759",
+   "rpe": 4,
+   "coach": "Prävention am Nachmittag nach dem langen Lauf erledigt, alle Übungen ohne Zusatzgewicht wie vorgegeben, RPE 4. Mit Abstand zum Lauf genau richtig platziert. Im Januar bei Wadenheben und Tibialis Raises mit leichtem Gewicht beginnen."
   }
  },
  "extras": {
