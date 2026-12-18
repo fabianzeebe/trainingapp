@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T09:02:36.209Z",
+ "at": "2026-12-18T14:57:50.144Z",
  "source": "app",
  "planVersion": 8,
  "overrides": {
@@ -150,6 +150,16 @@
     "Nordic Hamstring Curl (assistiert)": "10kg"
    },
    "ts": 1797411752204
+  },
+  "2026-12-18-2": {
+   "done": true,
+   "date": "2026-12-18",
+   "min": 25,
+   "km": null,
+   "watts": null,
+   "hr": null,
+   "rpe": 4,
+   "ts": 1797605866141
   }
  },
  "extras": {},
