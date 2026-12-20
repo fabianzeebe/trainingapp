@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:13:09.364Z",
+ "updated": "2026-12-20T17:13:20.526Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1314,6 +1314,22 @@
     ],
     "coach": "Sehr locker: Ø 5:03/km bei HF 134 – das ist bei gleicher Pace 4 Schläge weniger als vor einer Woche, trotz Wind. Die Form zeigt nach oben. Damit der Wochenumfang nicht davonläuft (53 km geplant + 8), wird der lockere Lauf am Donnerstag auf 6 km gekürzt.",
     "id": "s21007240846"
+   }
+  ],
+  "2026-12-20": [
+   {
+    "source": "strava",
+    "sport": "run",
+    "title": "Lauf locker (Reisetag)",
+    "min": 36,
+    "km": 7.1,
+    "pace": 306,
+    "hr": 136,
+    "maxHr": 143,
+    "elev": 78,
+    "stravaId": "21412037414",
+    "coach": "Kurzer lockerer Lauf am Reisetag: 7,1 km in Ø 5:06/km bei HF 136 (max 143). Erst leicht bergab zügiger (4:44–4:49), zurück bergauf 5:16–5:30 bei HF 137–139. Locker, und nach der Anreise in der Höhe tut so ein Lauf gut. Ab morgen Skitage: Läufe nur optional, die Oberschenkel bekommen beim Skifahren genug ab.",
+    "id": "s21412037414"
    }
   ]
  },
