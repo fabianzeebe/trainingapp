@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:13:20.526Z",
+ "updated": "2026-12-21T20:28:45.509Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1330,6 +1330,18 @@
     "stravaId": "21412037414",
     "coach": "Kurzer lockerer Lauf am Reisetag: 7,1 km in Ø 5:06/km bei HF 136 (max 143). Erst leicht bergab zügiger (4:44–4:49), zurück bergauf 5:16–5:30 bei HF 137–139. Locker, und nach der Anreise in der Höhe tut so ein Lauf gut. Ab morgen Skitage: Läufe nur optional, die Oberschenkel bekommen beim Skifahren genug ab.",
     "id": "s21412037414"
+   }
+  ],
+  "2026-12-21": [
+   {
+    "source": "strava",
+    "sport": "other",
+    "title": "Skitag 1 (alpin)",
+    "min": 104,
+    "km": 31.6,
+    "stravaId": "21420759581",
+    "coach": "Erster Skitag: 1:44 h reine Fahrzeit über gut 6 h, 31,6 km Pisten bei −7 °C. Zählt als exzentrisches Oberschenkeltraining. Kein Lauf dazu, genau richtig am ersten Tag in der Höhe. Abends Mobility für Hüfte und Adduktoren.",
+    "id": "s21420759581"
    }
   ]
  },

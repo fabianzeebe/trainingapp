@@ -84,3 +84,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-18 14:58 UTC – 18.12. Prävention importiert (25′, RPE 4, ohne Gewicht; App-Eintrag maßgeblich).
 - 2026-12-19 16:13 UTC – 19.12. Lauf locker als hügeliger Trail importiert: 12,7 km, 242 hm, 5:45/km, HF 131, ohne Steigerungen. Wochenanalyse KW 51 geschrieben.
 - 2026-12-20 17:13 UTC – 20.12. Zusatzlauf am Reisetag importiert: 7,1 km, 5:06/km, HF 136.
+- 2026-12-21 20:28 UTC – 21.12. Skitag 1 als Zusatzeinheit importiert (1:44 h Fahrzeit, 31,6 km).
