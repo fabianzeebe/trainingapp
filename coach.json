@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:28:45.509Z",
+ "updated": "2026-12-22T19:04:08.386Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1337,11 +1337,23 @@
     "source": "strava",
     "sport": "other",
     "title": "Skitag 1 (alpin)",
-    "min": 104,
+    "min": 251,
     "km": 31.6,
     "stravaId": "21420759581",
-    "coach": "Erster Skitag: 1:44 h reine Fahrzeit über gut 6 h, 31,6 km Pisten bei −7 °C. Zählt als exzentrisches Oberschenkeltraining. Kein Lauf dazu, genau richtig am ersten Tag in der Höhe. Abends Mobility für Hüfte und Adduktoren.",
+    "coach": "Erster Skitag: 4:11 h Abfahrtszeit laut Strava-App, 31,6 km Pisten bei −7 °C. Zählt als exzentrisches Oberschenkeltraining. Kein Lauf dazu, genau richtig am ersten Tag in der Höhe. Abends Mobility für Hüfte und Adduktoren.",
     "id": "s21420759581"
+   }
+  ],
+  "2026-12-22": [
+   {
+    "source": "strava",
+    "sport": "other",
+    "title": "Skitag 2 (alpin)",
+    "min": 119,
+    "km": 43.4,
+    "stravaId": "21432471956",
+    "coach": "Zweiter Skitag: 43,4 km Pisten bei −8 °C, deutlich mehr als gestern (31,6 km), Spitze 76 km/h. Dauer vorläufig 1:59 h Bewegungszeit aus der Strava-Schnittstelle; die Abfahrtszeit aus der Strava-App wird nachgetragen. Kein Lauf – bei zwei vollen Skitagen hintereinander richtig.",
+    "id": "s21432471956"
    }
   ]
  },
