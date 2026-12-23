@@ -86,3 +86,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-20 17:13 UTC – 20.12. Zusatzlauf am Reisetag importiert: 7,1 km, 5:06/km, HF 136.
 - 2026-12-21 20:28 UTC – 21.12. Skitag 1 als Zusatzeinheit importiert (1:44 h Fahrzeit, 31,6 km).
 - 2026-12-22 19:05 UTC – Skitage: Dauer = Bewegungszeit aus Strava (Athlet). 21.12. 1:44 h, 22.12. 1:59 h (43,4 km).
+- 2026-12-23 16:01 UTC – 23.12. Skitag 3 (1:56 h, 44,5 km) und Mobility 32′ inkl. Tibialis Raises + Band-Fußübungen importiert.

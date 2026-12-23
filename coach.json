@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:05:55.600Z",
+ "updated": "2026-12-23T16:01:33.129Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1194,6 +1194,14 @@
    "stravaId": "21399201818",
    "laps": 15,
    "coach": "Statt flach 12 km locker: hügeliger Trail mit 242 Höhenmetern, 12,7 km in Ø 5:45/km bei HF 131 (max 148). Die Pace ist auf diesem Profil kein Maßstab – entscheidend ist, dass die HF trotz Anstiegen mit bis zu 50 hm pro km fast durchgehend bei 128–134 blieb. Genau richtig einen Tag nach dem langen Lauf, mit Steady-Finish. Steigerungen auf Trail wegzulassen ist richtig; die holen wir am 25.12. nach."
+  },
+  "2026-12-23-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-23",
+   "min": 32,
+   "stravaId": "21444953556",
+   "coach": "Mobility nach dem Skitag, 32′, dazu zusätzlich Tibialis Raises und seitliche Fußbewegungen mit Band für die Schienbeine. Sehr gut: Die Schienbeinmuskulatur ist beim Skifahren wenig gefordert, beim Laufen aber wichtig, gerade wenn der Umfang wieder steigt. Am 25.12. kommen die Tibialis Raises in der Prävention noch einmal – dann normal mitmachen, aber nicht bis zur Erschöpfung."
   }
  },
  "extras": {
@@ -1354,6 +1362,18 @@
     "stravaId": "21432471956",
     "coach": "Zweiter Skitag: 1:59 h Bewegungszeit, 43,4 km Pisten bei −8 °C, deutlich mehr als gestern, Spitze 76 km/h. Kein Lauf – bei zwei vollen Skitagen hintereinander richtig.",
     "id": "s21432471956"
+   }
+  ],
+  "2026-12-23": [
+   {
+    "source": "strava",
+    "sport": "other",
+    "title": "Skitag 3 (alpin)",
+    "min": 116,
+    "km": 44.5,
+    "stravaId": "21444276223",
+    "coach": "Dritter Skitag: 1:56 h Bewegungszeit, 44,5 km Pisten bei −10 °C, Spitze 82 km/h. Drei volle Skitage in Folge sind für die Oberschenkel eine ordentliche Belastung – der optionale Lauf morgen nur, wenn die Beine sich gut anfühlen.",
+    "id": "s21444276223"
    }
   ]
  },
