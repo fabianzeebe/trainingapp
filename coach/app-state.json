@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T15:20:57.161Z",
+ "at": "2026-12-25T16:42:10.497Z",
  "source": "app",
  "planVersion": 8,
  "overrides": {
@@ -167,6 +167,16 @@
    "missed": true,
    "date": "2026-12-22",
    "ts": 1798039253159
+  },
+  "2026-12-25-2": {
+   "done": true,
+   "date": "2026-12-25",
+   "min": 25,
+   "km": null,
+   "watts": null,
+   "hr": null,
+   "rpe": null,
+   "ts": 1798216926490
   }
  },
  "extras": {},
