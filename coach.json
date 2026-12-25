@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:54:55.452Z",
+ "updated": "2026-12-25T16:42:44.179Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1234,6 +1234,14 @@
    "stravaId": "21462603073",
    "laps": 23,
    "coach": "12,2 km mit 132 hm in Ø 5:07/km bei HF 138. Der lockere Teil (11 km) lag je nach Gefälle bei 4:44–5:23/km mit HF 134–140 – trotz Höhe und Wellen sehr ruhig. Dann 5 Steigerungen statt 6, alle bergauf (2–5 % Steigung): je 20″ in ~3:45–3:55/km, 530–600 W, Kadenz 181–184, HF max 154. Bergauf ist ein Tempo von knapp 3:50 genau richtig dosiert: locker-schnell, keine Sprints. Hill Strides sind sogar ein guter Kraftreiz. Dass du sie etwas rausgenommen hast, war richtig."
+  },
+  "2026-12-25-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-25",
+   "min": 25,
+   "stravaId": "21465301825",
+   "coach": "Prävention am späten Nachmittag erledigt (laut App 25′), mit gutem Abstand zum Lauf am Mittag. Dritte Präventions-Einheit: Ab Januar bei Wadenheben und Tibialis Raises mit leichtem Zusatzgewicht beginnen, wenn alles schmerzfrei bleibt."
   }
  },
  "extras": {
