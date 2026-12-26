@@ -90,3 +90,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-24 17:29 UTC – 24.12. Skitag 4 (29′) und Lauf locker 7,3 km / 82 hm (5:15/km, HF 140; bergab 4:55–4:59, bergauf 5:18–5:35) importiert.
 - 2026-12-25 11:54 UTC – 25.12. Lauf locker + 5 Hill Strides importiert: 12,2 km / 132 hm, 5:07/km, HF 138 (max 154).
 - 2026-12-25 16:42 UTC – 25.12. Prävention importiert (App: 25′).
+- 2026-12-26 10:34 UTC – 26.12. Lauf locker nach Zeit importiert: 46′, 9,0 km / 100 hm, 5:09/km, HF 137.

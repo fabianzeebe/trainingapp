@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:42:44.179Z",
+ "updated": "2026-12-26T10:34:04.524Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1242,6 +1242,22 @@
    "min": 25,
    "stravaId": "21465301825",
    "coach": "Prävention am späten Nachmittag erledigt (laut App 25′), mit gutem Abstand zum Lauf am Mittag. Dritte Präventions-Einheit: Ab Januar bei Wadenheben und Tibialis Raises mit leichtem Zusatzgewicht beginnen, wenn alles schmerzfrei bleibt."
+  },
+  "2026-12-26-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-26",
+   "min": 46,
+   "km": 9,
+   "pace": 309,
+   "hr": 137,
+   "maxHr": 146,
+   "watts": 384,
+   "np": null,
+   "elev": 100,
+   "stravaId": "21471096953",
+   "laps": 10,
+   "coach": "Nach Zeit statt Kilometern gelaufen – bei 100 hm genau richtig: 46′ (Plan 49′), 9,0 km in Ø 5:09/km bei HF 137 (max 146). Bergab 4:46–4:51, bergauf 5:14–5:33, die HF blieb dabei fast konstant bei 135–141. Sehr ruhig und gleichmäßig, gute Vorbelastung für den langen Lauf morgen."
   }
  },
  "extras": {
