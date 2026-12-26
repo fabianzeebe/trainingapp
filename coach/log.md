@@ -91,3 +91,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-25 11:54 UTC – 25.12. Lauf locker + 5 Hill Strides importiert: 12,2 km / 132 hm, 5:07/km, HF 138 (max 154).
 - 2026-12-25 16:42 UTC – 25.12. Prävention importiert (App: 25′).
 - 2026-12-26 10:34 UTC – 26.12. Lauf locker nach Zeit importiert: 46′, 9,0 km / 100 hm, 5:09/km, HF 137.
+- 2026-12-26 16:38 UTC – 26.12. Stabi D importiert (App: 36′, RPE 5).

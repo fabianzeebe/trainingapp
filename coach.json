@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:34:04.524Z",
+ "updated": "2026-12-26T16:38:40.530Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1258,6 +1258,15 @@
    "stravaId": "21471096953",
    "laps": 10,
    "coach": "Nach Zeit statt Kilometern gelaufen – bei 100 hm genau richtig: 46′ (Plan 49′), 9,0 km in Ø 5:09/km bei HF 137 (max 146). Bergab 4:46–4:51, bergauf 5:14–5:33, die HF blieb dabei fast konstant bei 135–141. Sehr ruhig und gleichmäßig, gute Vorbelastung für den langen Lauf morgen."
+  },
+  "2026-12-26-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-26",
+   "min": 36,
+   "stravaId": "21475782247",
+   "rpe": 5,
+   "coach": "Stabi D erledigt: 36′ laut App, RPE 5, Russian Twist mit 10 kg. Rumpf-Zirkel ohne Gym ist im Urlaub genau richtig. Am Abend vor dem langen Lauf moderat geblieben, gut."
   }
  },
  "extras": {
