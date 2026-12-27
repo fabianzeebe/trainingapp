@@ -95,4 +95,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 
 - 2026-12-27 14:38 UTC – Anpassung 2026-12-27-1: Langer Lauf So 27.12. → Di 29.12., nach Zeit ~2:10 h.
 - 2026-12-27 14:38 UTC – Anpassung 2026-12-29-1: Fahrtspiel Di 29.12. → Do 31.12.
-- 2026-12-27 14:38 UTC – Anpassung 2026-12-31-1: Lauf locker Do 31.12. gestrichen (Fahrtspiel dort).
+- 2026-12-27 14:38 UTC – Anpassung 2026-12-31-1: Lauf locker Do 31.12. gestrichen (Fahrtspiel dort).- 2026-12-27 14:39 UTC – Wochenanalyse KW 52 (Skiwoche) geschrieben.
