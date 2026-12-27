@@ -92,3 +92,7 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-25 16:42 UTC – 25.12. Prävention importiert (App: 25′).
 - 2026-12-26 10:34 UTC – 26.12. Lauf locker nach Zeit importiert: 46′, 9,0 km / 100 hm, 5:09/km, HF 137.
 - 2026-12-26 16:38 UTC – 26.12. Stabi D importiert (App: 36′, RPE 5).
+
+- 2026-12-27 14:38 UTC – Anpassung 2026-12-27-1: Langer Lauf So 27.12. → Di 29.12., nach Zeit ~2:10 h.
+- 2026-12-27 14:38 UTC – Anpassung 2026-12-29-1: Fahrtspiel Di 29.12. → Do 31.12.
+- 2026-12-27 14:38 UTC – Anpassung 2026-12-31-1: Lauf locker Do 31.12. gestrichen (Fahrtspiel dort).

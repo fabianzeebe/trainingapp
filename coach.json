@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:38:40.530Z",
+ "updated": "2026-12-27T14:38:59.341Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1938,30 +1938,31 @@
    }
   },
   "2026-12-27-1": {
-   "modNote": "Coach: Nach 4 Skitagen und auf Winterwegen: 26 statt 28 km, flach und ruhig.",
+   "modNote": "Coach: So 27.12. Wellness statt langem Lauf, Mo 28.12. evtl. Skitag – langer Lauf auf Di 29.12., nach Zeit (~2:10 h) wegen der Höhenmeter.",
    "replaced": {
     "sport": "run",
     "long": true,
     "load": "hard",
-    "title": "Langer Lauf 26 km",
-    "desc": "Möglichst flache, geräumte Strecke im Tal (Talweg/Rhone). Bei Schnee/Glätte Trailschuhe oder Spikes; notfalls in zwei Teilen oder teilweise auf dem Laufband. Nach den Skitagen ruhig laufen, HF unter 145.",
+    "title": "Langer Lauf ~2:10 h (nach Zeit)",
+    "desc": "Wegen der Höhenmeter nach Zeit statt Kilometern: ca. 2:10 h locker, HF unter 145 (bergauf eher 140). Möglichst flache, geräumte Strecke im Tal; Anstiege eher am Anfang. Trinken und 1–2 Gels mitnehmen (nach ~60 und ~90′). Nach einem Skitag am Montag die ersten 20′ besonders ruhig.",
     "steps": [
      {
       "t": "easy",
       "zone": "E",
-      "km": 26,
+      "min": 130,
       "label": "Locker"
      }
     ]
-   }
+   },
+   "date": "2026-12-29"
   },
   "2026-12-29-1": {
-   "modNote": "Coach: Fahrtspiel bleibt, bei Winterbedingungen auf dem Laufband.",
+   "modNote": "Coach: Di 29.12. kommt der lange Lauf – Fahrtspiel auf Do 31.12. (ersetzt dort den lockeren Lauf). Bei schweren Beinen stattdessen locker.",
    "replaced": {
     "sport": "run",
     "title": "Fahrtspiel 6× 2' HM-Tempo",
     "load": "moderate",
-    "desc": "Auf dem Laufband im Gym (1 % Steigung) oder auf einem geräumten flachen Abschnitt. Bei Schnee/Glätte lieber Laufband – sauberes Tempo ist wichtiger als draußen.",
+    "desc": "Auf dem Laufband im Gym (1 % Steigung) oder auf einem geräumten flachen Abschnitt. Bei Schnee/Glätte lieber Laufband – sauberes Tempo ist wichtiger als draußen. Wenn die Beine vom langen Lauf am Dienstag noch schwer sind: stattdessen 10 km locker.",
     "steps": [
      {
       "t": "wu",
@@ -1993,7 +1994,8 @@
       "label": "Auslaufen"
      }
     ]
-   }
+   },
+   "date": "2026-12-31"
   },
   "2026-12-30-2": {
    "modNote": "Coach: Kein eigenes Rad: optional Ergometer im Gym.",
@@ -2181,6 +2183,11 @@
    "modNote": "Coach: Weggelassen, weil die Radeinheit als Gravel-Ausfahrt (2:40 h) deutlich länger wurde – Beine frisch halten für den langen Lauf am Freitag.",
    "cancelled": true,
    "cancelReason": "Coach: Weggelassen, weil die Radeinheit als Gravel-Ausfahrt (2:40 h) deutlich länger wurde – Beine frisch halten für den langen Lauf am Freitag."
+  },
+  "2026-12-31-1": {
+   "modNote": "Coach: Do 31.12. kommt das Fahrtspiel (verschoben vom 29.12.) – lockerer Lauf entfällt.",
+   "cancelled": true,
+   "cancelReason": "Coach: Do 31.12. kommt das Fahrtspiel (verschoben vom 29.12.) – lockerer Lauf entfällt."
   }
  }
 }
