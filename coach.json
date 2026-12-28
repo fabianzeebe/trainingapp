@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:39:19.626Z",
+ "updated": "2026-12-28T14:18:00.686Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1267,6 +1267,22 @@
    "stravaId": "21475782247",
    "rpe": 5,
    "coach": "Stabi D erledigt: 36′ laut App, RPE 5, Russian Twist mit 10 kg. Rumpf-Zirkel ohne Gym ist im Urlaub genau richtig. Am Abend vor dem langen Lauf moderat geblieben, gut."
+  },
+  "2026-12-27-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-28",
+   "min": 136,
+   "km": 26.4,
+   "pace": 309,
+   "hr": 141,
+   "maxHr": 152,
+   "watts": 394,
+   "np": null,
+   "elev": 75,
+   "stravaId": "21495660780",
+   "laps": 27,
+   "coach": "Sehr guter langer Lauf, endlich flach: 26,4 km in 2:16 h, Ø 5:09/km bei HF 141 (max 152, nur kurz im ersten km). Extrem gleichmäßig – alle Kilometer zwischen 5:03 und 5:14, die HF lag von km 2 bis km 24 konstant bei 139–142 und stieg erst auf den letzten 2 km leicht auf 143. Kaum Drift über 2¼ h, und das nach vier Skitagen und in der Höhe: Die aerobe Basis hat die Skiwoche ohne Verlust überstanden. Ein paar Sekunden langsamer als in München bei gleicher HF – das ist die Höhe, kein Formverlust."
   }
  },
  "extras": {
@@ -1465,7 +1481,8 @@
   "2026-11-27": "Heute nur Grundlage auf der Rolle (200–225 W). Abends Couch-Stretch 2× 60 s/Seite (rechts länger), Oberschenkel vorne/seitlich mit Massagegun, Glute Bridge 2× 15. Samstag ist der lockere Lauf der Check für den Hüftbeuger.",
   "2026-12-20": "Reisetag in die Schweiz – frei. Ab hier 2 Wochen ohne Rad, Fokus Laufen + Skifahren.",
   "2026-12-21": "Skitage 21.–24.12.: Skifahren zählt als Training (Oberschenkel, exzentrisch). Erster Tag eher ruhig angehen, viel trinken (Höhe, trockene Luft). Läufe an diesen Tagen sind optional und ganz locker; abends 10–20 min Mobility. Am 25.12. geht es mit normalem Lauftraining weiter.",
-  "2026-11-26": "Hüftbeuger: Beim Einfahren auf Zwicken achten. Zieht es bei Belastung, Sweet Spot abbrechen und 60′ locker fahren. Heute Abend Hüftbeuger-Dehnung im Ausfallschritt (2× 60 s/Seite, Becken nach vorn kippen, nicht ins Hohlkreuz) und Gesäß aktivieren (Glute Bridge 2× 15)."
+  "2026-11-26": "Hüftbeuger: Beim Einfahren auf Zwicken achten. Zieht es bei Belastung, Sweet Spot abbrechen und 60′ locker fahren. Heute Abend Hüftbeuger-Dehnung im Ausfallschritt (2× 60 s/Seite, Becken nach vorn kippen, nicht ins Hohlkreuz) und Gesäß aktivieren (Glute Bridge 2× 15).",
+  "2026-12-29": "Nach dem langen Lauf am Montag: Ruhetag. Optional 30–40′ ganz locker (HF unter 135) oder Skifahren/Spaziergang – keine Pflicht."
  },
  "weekNotes": {
   "2026-10-26": "Erholungswoche nach dem Isartal-HM (vor Planstart): 2 Läufe mit 35 km (10,5 km locker + 24,5 km Long Run), 2 Gravel-Ausfahrten mit ~4:45 h und 1× Beine & Stabi. Alle Läufe im Grundlagenbereich (HF Ø 138–141) ohne nennenswerte HF-Drift – die Erholung vom HM ist gut verlaufen und die aerobe Basis stimmt. Einziger Punkt: der Long Run 5 Tage nach dem HM war früh, durch den Ruhetag am Samstag aber gut abgefangen. Ausblick KW 45: Mo Ruhetag, Di/Mi locker laufen + Stabi, ab Do Gardasee mit Fokus Rad. Ab Montag ordne ich alles dem Plan zu.",
@@ -1939,7 +1956,7 @@
    }
   },
   "2026-12-27-1": {
-   "modNote": "Coach: So 27.12. Wellness statt langem Lauf, Mo 28.12. evtl. Skitag – langer Lauf auf Di 29.12., nach Zeit (~2:10 h) wegen der Höhenmeter.",
+   "modNote": "Coach: So 27.12. Wellness statt langem Lauf – spontan am Mo 28.12. gelaufen (flach im Tal).",
    "replaced": {
     "sport": "run",
     "long": true,
@@ -1955,10 +1972,10 @@
      }
     ]
    },
-   "date": "2026-12-29"
+   "date": "2026-12-28"
   },
   "2026-12-29-1": {
-   "modNote": "Coach: Di 29.12. kommt der lange Lauf – Fahrtspiel auf Do 31.12. (ersetzt dort den lockeren Lauf). Bei schweren Beinen stattdessen locker.",
+   "modNote": "Coach: Mo 28.12. kam der lange Lauf – Fahrtspiel bleibt am Do 31.12. (3 Tage Abstand), ersetzt dort den lockeren Lauf. Bei schweren Beinen stattdessen locker.",
    "replaced": {
     "sport": "run",
     "title": "Fahrtspiel 6× 2' HM-Tempo",
