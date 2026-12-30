@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T16:34:45.334Z",
+ "at": "2026-12-30T11:31:50.631Z",
  "source": "app",
  "planVersion": 8,
  "overrides": {
@@ -191,6 +191,17 @@
     "Russian Twist mit Gewicht": "10kg"
    },
    "ts": 1798302881331
+  },
+  "2026-12-30-1": {
+   "done": true,
+   "date": "2026-12-30",
+   "min": 47,
+   "km": null,
+   "pace": null,
+   "watts": null,
+   "hr": null,
+   "rpe": 5,
+   "ts": 1798630307290
   }
  },
  "extras": {},
