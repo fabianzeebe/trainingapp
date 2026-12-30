@@ -99,3 +99,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 
 - 2026-12-28 14:18 UTC – Anpassung 2026-12-27-1: Langer Lauf → Mo 28.12. (spontan gelaufen).
 - 2026-12-28 14:18 UTC – Anpassung 2026-12-29-1: Fahrtspiel bleibt Do 31.12.- 2026-12-28 14:18 UTC – 28.12. Langer Lauf (spontan) importiert: 26,4 km flach, 5:09/km, HF 141 (max 152), kaum Drift. Di 29.12. Ruhetag (optional locker).
+- 2026-12-30 11:32 UTC – 30.12. Stabi A importiert (App: 47′, RPE 5).

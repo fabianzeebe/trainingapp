@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:18:00.686Z",
+ "updated": "2026-12-30T11:32:28.748Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1283,6 +1283,15 @@
    "stravaId": "21495660780",
    "laps": 27,
    "coach": "Sehr guter langer Lauf, endlich flach: 26,4 km in 2:16 h, Ø 5:09/km bei HF 141 (max 152, nur kurz im ersten km). Extrem gleichmäßig – alle Kilometer zwischen 5:03 und 5:14, die HF lag von km 2 bis km 24 konstant bei 139–142 und stieg erst auf den letzten 2 km leicht auf 143. Kaum Drift über 2¼ h, und das nach vier Skitagen und in der Höhe: Die aerobe Basis hat die Skiwoche ohne Verlust überstanden. Ein paar Sekunden langsamer als in München bei gleicher HF – das ist die Höhe, kein Formverlust."
+  },
+  "2026-12-30-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-30",
+   "min": 47,
+   "stravaId": "21520476510",
+   "rpe": 5,
+   "coach": "Stabi A erledigt: 47′ laut App, RPE 5. Zwei Tage nach dem langen Lauf genau richtig platziert, morgen ist Zeit fürs Fahrtspiel."
   }
  },
  "extras": {
