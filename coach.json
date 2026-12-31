@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:32:28.748Z",
+ "updated": "2026-12-31T13:24:23.758Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1292,6 +1292,22 @@
    "stravaId": "21520476510",
    "rpe": 5,
    "coach": "Stabi A erledigt: 47′ laut App, RPE 5. Zwei Tage nach dem langen Lauf genau richtig platziert, morgen ist Zeit fürs Fahrtspiel."
+  },
+  "2026-12-29-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2026-12-31",
+   "min": 55,
+   "km": 11.2,
+   "pace": 294,
+   "hr": 146,
+   "maxHr": 170,
+   "watts": 407,
+   "np": null,
+   "elev": 57,
+   "stravaId": "21532093613",
+   "laps": 20,
+   "coach": "Fahrtspiel 6× 2′ bei Schnee und −4 °C, nach HF gesteuert: 3:39 / 3:42 / 3:42 / 3:45 / 3:44 / 3:42 bei Ø HF 163 / 160 / 162 / 160 / 160 / 163 (max 166–170). Die HF lag damit am unteren Rand der Vorgabe (162–169), die Pace aber 7–12 s/km schneller als die HM-Pace (3:49–3:53) – eher 10-km-Tempo. Wichtig: Bei nur 2′ steigt die HF nicht bis zum Gleichgewicht, sie hinkt 1–2 Minuten hinterher. Bei kurzen Wiederholungen führt Steuern nach HF deshalb fast immer zu etwas zu schnellem Tempo, hier ist die Pace der bessere Maßstab. Trotzdem eine starke, kontrollierte Einheit: sehr gleichmäßig, Kadenz 174–175, keine Ermüdung über die 6 Wiederholungen, und das 3 Tage nach 26 km. Bestätigt die neue Schwelle von 3:50 oder sogar etwas schneller."
   }
  },
  "extras": {
