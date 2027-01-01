@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:24:23.758Z",
+ "updated": "2027-01-01T13:11:55.003Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1308,6 +1308,22 @@
    "stravaId": "21532093613",
    "laps": 20,
    "coach": "Fahrtspiel 6× 2′ bei Schnee und −4 °C, nach HF gesteuert: 3:39 / 3:42 / 3:42 / 3:45 / 3:44 / 3:42 bei Ø HF 163 / 160 / 162 / 160 / 160 / 163 (max 166–170). Die HF lag damit am unteren Rand der Vorgabe (162–169), die Pace aber 7–12 s/km schneller als die HM-Pace (3:49–3:53) – eher 10-km-Tempo. Wichtig: Bei nur 2′ steigt die HF nicht bis zum Gleichgewicht, sie hinkt 1–2 Minuten hinterher. Bei kurzen Wiederholungen führt Steuern nach HF deshalb fast immer zu etwas zu schnellem Tempo, hier ist die Pace der bessere Maßstab. Trotzdem eine starke, kontrollierte Einheit: sehr gleichmäßig, Kadenz 174–175, keine Ermüdung über die 6 Wiederholungen, und das 3 Tage nach 26 km. Bestätigt die neue Schwelle von 3:50 oder sogar etwas schneller."
+  },
+  "2027-01-01-1": {
+   "done": true,
+   "source": "strava",
+   "date": "2027-01-01",
+   "min": 61,
+   "km": 12,
+   "pace": 305,
+   "hr": 140,
+   "maxHr": 147,
+   "watts": 389,
+   "np": null,
+   "elev": 59,
+   "stravaId": "21543829244",
+   "laps": 12,
+   "coach": "Lockerer Lauf genau wie geplant: 12,0 km, Ø 5:05/km, HF 140 (max 147), also im Locker-Bereich (127–145). Bis km 6 mit Rückenwind 4:50–5:03/km, ab km 7 gegen den Wind und leicht bergauf 5:09–5:16/km, die HF blieb dabei konstant bei 140–142. Richtig gemacht: nach HF statt nach Pace gesteuert, so bleibt der Lauf wirklich locker. Einen Tag nach dem Fahrtspiel ohne erkennbare Ermüdung."
   }
  },
  "extras": {
