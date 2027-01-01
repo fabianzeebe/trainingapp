@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:11:55.003Z",
+ "updated": "2027-01-01T20:28:47.776Z",
  "actuals": {
   "2026-11-03-1": {
    "done": true,
@@ -1324,6 +1324,14 @@
    "stravaId": "21543829244",
    "laps": 12,
    "coach": "Lockerer Lauf genau wie geplant: 12,0 km, Ø 5:05/km, HF 140 (max 147), also im Locker-Bereich (127–145). Bis km 6 mit Rückenwind 4:50–5:03/km, ab km 7 gegen den Wind und leicht bergauf 5:09–5:16/km, die HF blieb dabei konstant bei 140–142. Richtig gemacht: nach HF statt nach Pace gesteuert, so bleibt der Lauf wirklich locker. Einen Tag nach dem Fahrtspiel ohne erkennbare Ermüdung."
+  },
+  "2027-01-01-2": {
+   "done": true,
+   "source": "strava",
+   "date": "2027-01-01",
+   "min": 25,
+   "stravaId": "21547547711",
+   "coach": "Prävention erledigt (Eintrag in der App: 25′). Hüfte, Schienbein und Waden nach dem lockeren Lauf genau richtig platziert. Ab der nächsten Einheit im Januar wie besprochen mit leichten Gewichten bei den Waden- und Tibialis-Raises starten."
   }
  },
  "extras": {

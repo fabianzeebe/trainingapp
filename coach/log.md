@@ -102,3 +102,4 @@ Chronologisches Protokoll der Importe, Analysen und Plananpassungen (neueste unt
 - 2026-12-30 11:32 UTC – 30.12. Stabi A importiert (App: 47′, RPE 5).
 - 2026-12-31 13:24 UTC – 31.12. Fahrtspiel 6× 2′ importiert: 3:39–3:45/km (Soll 3:49–3:53) bei HF 160–163 (Soll 162–169), nach HF gesteuert.
 - 2027-01-01 13:11 UTC – 01.01. Lauf locker importiert: 12,0 km, 5:05/km, HF 140 (max 147); ab km 7 Gegenwind/bergauf, nach HF gesteuert.
+- 2027-01-01 20:28 UTC – 01.01. Prävention importiert (App: 25′).
